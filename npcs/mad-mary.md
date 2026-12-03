@@ -48,6 +48,7 @@ nav_order: 5
 
 - [Session 1.5b – A Mother's Grief](../sessions/s01-5b.md)
 - [Session 2.5a – Rumors, Tall-Tales, There Must Be a Strahd of Truth...](../sessions/s02-5a.md)
+- [The Deva of St. Markovia's Abbey](the-deva.md)
 - [Key Items](../items.md)
 - [Session 9 prep (superseded)](../archive/s09-prep.md)
 - [Changelog](../changelog.md)

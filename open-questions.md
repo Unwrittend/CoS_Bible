@@ -15,7 +15,7 @@ nav_order: 4
 
   
 
-  - [Khirad](npcs/khirad.md)/Void Child's true identity — Elder Evil vs. corrupted Winter Fane remnant. Needs reconciling before [Gaille](pcs/gaille.md)'s arc advances further.
+  - [Khirad](npcs/khirad.md)/Void Child's true identity — ~~Elder Evil~~ (rejected 2026-12-02) — Spring Fane shard (leaning) vs. corrupted Winter Fane remnant. Needs reconciling before [Gaille](pcs/gaille.md)'s arc advances further.
   - The Amber Temple's exact relationship to the Spring Fane's imprisonment — literally named for [Baba Lysaga](npcs/baba-lysaga.md)'s act, or an older nexus she later exploited?
   - Winter Fane's animal symbol — still a placeholder/question mark. *(2026-09-15 ideation: her primordial beast is the Winter Worm — [The Primordial Beasts](archive/s10-prep.md#the-primordial-beasts). Not explicitly confirmed as her "animal symbol.")*
   - The Soul Trap discovery mechanism during the Silver Age — self-identified as chronologically inconsistent, left open.
@@ -51,7 +51,7 @@ nav_order: 4
   - How [Ireena](npcs/ireena-kolyana.md)/Tatiana's convergence-point role will surface to the players — needs seeding, not exposition.
   - Which NPC branch ([Casimir](npcs/kasimir-velikov.md)/[Petrina](npcs/petrina-velikanova.md) vs. [Lady Watcher](npcs/lady-fiona-watcher.md)/[Stella](npcs/stella-watcher.md) vs. [Victor](npcs/victor-volokovich.md)) actually leads the party to the [Tome of Strahd](lore/tome-of-strahd.md) — deliberately left redundant/branching.
   - The Volokoviches' redeeming trait/nuance — still being worked out. *(2026-09-15: goals articulated — [Vallaki's Factions (current working model)](archive/s10-prep.md#vallakis-factions-current-working-model) — but a redeeming trait still isn't named.)*
-  - No quest hook yet points toward the Abbey of [Saint Markovia](npcs/saint-markovia.md) — a gap.
+  - ~~No quest hook yet points toward the Abbey of [Saint Markovia](npcs/saint-markovia.md) — a gap.~~ **Addressed 2026-12-02 (ideation):** [Lyasra](pcs/lyasra.md)'s quest and [Theren](pcs/theren.md)'s search both lead there, since [the Deva](npcs/the-deva.md) wears [Reysatra](npcs/reysatra.md)'s body.
   - ~~[Isaac](npcs/izek-strazani.md) "Izek" Strazani as Ireena's brother~~ — **RESOLVED 2026-09-24: canon.** Still open: how the two were separated (ideation only), and when and how the relationship is revealed.
   - **(Added 2026-09-24)** When and how Izek realizes Ireena is the red-haired woman of his dreams (dye growing out or washing off, catching her unguarded), and where the resulting abduction fight happens.
   - ~~**(Added 2026-09-24)** Watcher family naming: is **Nikolai** the dead husband or a son?~~ — **RESOLVED 2026-09-24: both.** The husband is Nikolai; the son is Nikolai II.
@@ -96,6 +96,15 @@ nav_order: 4
   - ~~Why did [Belinda](items.md#belinda) feel she was "in the right place" in Vallaki?~~ **RESOLVED 2026-10-21 (GM-confirmed):** she sensed her sister [Gertruda](npcs/gertruda-stiegler.md), who is in hiding with [Von Richten](npcs/von-richten.md) as a carnival troupe. **Still open:** where in Vallaki the troupe is staying (RAW puts Rictavio and his wagon at the Blue Water Inn), what the troupe looks like to outsiders, and how and when the party, especially [Jacob](pcs/jacob.md), finds them.
   - Did Kasimir follow the party into Vallaki?
   - What do the Void Child's angelfish and swirling-liquid images mean?
+
+**From the Fanes/PCs/Strahd ideation recap (added 2026-12-02):**
+
+  - Where exactly Reysatra's soul is held (the Amber Temple is the working guess), and what her pact with the Deva gave her.
+  - How the Deva came to be fallen, and how its vampire offer to Lyasra connects to the Winter Fane.
+  - What becoming a Fane's vessel costs or changes for a PC, and how each offer is made.
+  - Where the [Larkwing shield](items.md#the-larkwing-shield) is now.
+  - Argonvost and Andral's era: preferred (a), active from then on, vs. alternative (b), only Reysatra and a few followers helped Andral.
+  - Were the PCs with Fanes drawn into Barovia by them? (Implied by Theren being the only one who came by choice.)
 
 **Encounters & tone:**
 

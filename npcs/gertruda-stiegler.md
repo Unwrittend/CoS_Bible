@@ -76,6 +76,7 @@ nav_order: 4
 - [Session 5 - Meeting Ireena](../sessions/s05.md)
 - [Session 9 - Campfire Confessions & the Woodcutter's Bride](../sessions/s09.md)
 - [Jacob](../pcs/jacob.md)
+- [The Deva of St. Markovia's Abbey](the-deva.md)
 - [Von Richten](von-richten.md)
 - [Key Items](../items.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)

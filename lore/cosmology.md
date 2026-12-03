@@ -8,7 +8,7 @@ nav_order: 1
 
 # Cosmology — the Fanes, Strahd's deaths, and the Order of the Silver Dragon
 
-**\[IDEA — NONCANONICAL\] Everything in this section originates from Chris & Michelle's worldbuilding/ideation sessions, not from actual play.** It is GM-only background until something in a session reveals or confirms it. Sources: the two-part Fanes/[Von Richten](../npcs/von-richten.md) worldbuilding session, the *Recapping Session — First Death and Silver Dragon Order*, *[Strahd](../npcs/strahd-von-zarovich.md)'s Motivations, Goals and Character Development Discussion*, and the *\[Untitled\] Strahd Characterization & Reward Items session*.
+**\[IDEA — NONCANONICAL\] Everything in this section originates from Chris & Michelle's worldbuilding/ideation sessions, not from actual play.** It is GM-only background until something in a session reveals or confirms it. Sources: the two-part Fanes/[Von Richten](../npcs/von-richten.md) worldbuilding session, the *Recapping Session — First Death and Silver Dragon Order*, *[Strahd](../npcs/strahd-von-zarovich.md)'s Motivations, Goals and Character Development Discussion*, and the *\[Untitled\] Strahd Characterization & Reward Items session*. Additions dated 2026-12-02 come from the *Ideation recap: Fanes, PCs & Strahd*.
 
 ## The Fanes: core structure
 
@@ -19,14 +19,22 @@ The Fanes are nature goddesses, each tied to a season, a time-domain (past/prese
 |  |  |  |  |  |  |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | **Fane** | **Season** | **Time domain** | **Worshippers** | **Animal** | **Status** |
-| **Spring** | Spring | Past | Swamp folk | Spider | Captured in amber by [Baba Lysaga](../npcs/baba-lysaga.md) |
+| **Spring** | Spring | Past | Swamp folk | Spider | Captured in amber by [Baba Lysaga](../npcs/baba-lysaga.md); a shard of her may be the [Void Child](../npcs/khirad.md) (2026-12-02, leaning) |
 | **Summer** | Summer | Present | Forest folk | Wolf | Killed by [Strahd](../npcs/strahd-von-zarovich.md); becomes the Gulthias Tree |
 | **Autumn** | Autumn | Future | Mountain folk | Raven | Survives as **[Madam Eva](../npcs/madam-eva.md)** |
-| **Winter** | Winter | Death | None (unworshipped) | Unassigned/TBD | Corrupted; joined the Dark Powers/Mother Night; became the mists — **tentatively identified as [Void Child](../npcs/khirad.md)/Khirad (REVISION, unresolved — see [Void Child's entry](../npcs/khirad.md))** |
+| **Winter** | Winter | Death & rebirth | None (unworshipped) | Unassigned/TBD | Corrupted; joined the Dark Powers/Mother Night; became the mists — **once tentatively identified as [Void Child](../npcs/khirad.md)/Khirad; 2026-12-02 ideation leans toward the Void Child being a Spring Fane shard instead (REVISION, see [Void Child's entry](../npcs/khirad.md))** |
 
   
 
 **Primordial beasts (added 2026-09-24, ideation):** each Fane also has a sentient **primordial beast** — Winter: **the Winter Worm** (Lake Zarovich); Spring: a great spider (Baba Lysaga's creeping hut floated as an automaton imitation of it); Summer: undecided; Autumn: **the Roc of Mount Gakis**. This effectively fills the Winter Fane's "Unassigned/TBD" animal slot with the worm, though the GMs framed it as a beast rather than a symbol. Full detail in **[The Primordial Beasts](../archive/s10-prep.md#the-primordial-beasts)**.
+
+**Winter's domain widened (2026-12-02, ideation):** the Winter Fane covers **rebirth** as well as death. This adds to "Death" rather than replacing it.
+
+## The Fanes as power source; PC vessels (2026-12-02)
+
+**\[IDEA — NONCANONICAL\]** The Fanes are the campaign's wish-granter or power source: [Strahd](../npcs/strahd-von-zarovich.md) wants them to escape Barovia, and each PC except [Theren](../pcs/theren.md) is tied to one Fane and may be offered the chance to become its vessel by the campaign's end ([Gaille](../pcs/gaille.md)–Spring, [Reyna](../pcs/reyna.md)–Summer, [Cassandra](../pcs/cassandra-priam.md)–Autumn, [Lyasra](../pcs/lyasra.md)–Winter). Full detail: **[Campaign structure: the three stories](campaign-structure.md)**.
+
+  - **Summer and [Reyna](../pcs/reyna.md):** because the werewolves were born from the Summer Fane's blood, they and the druids sense her presence around Reyna. Werewolves can smell her, and she smells like them.
 
 ## Founding tragedy ("Rise of Strahd")
 
@@ -50,7 +58,7 @@ The Fanes are nature goddesses, each tied to a season, a time-domain (past/prese
 
   - Madam Eva could restore her own full divinity now, but knows doing so would kill her while she's this weak alone — hence her long game of manipulating others ([Cassandra](../pcs/cassandra-priam.md), [Von Richten](../npcs/von-richten.md), [Argonvost](../npcs/argonvost.md) historically, the party) into doing the restoration work for her.
   - Von Richten's undead-caching activity is tied to Madam Eva — she covertly helped implant/encourage his obsession with Summer Fane lore as one of her ongoing (morally grim) attempts to make progress restoring the Summer Fane. Offered as her rationale for tolerating him despite his hatred of the Vistani.
-  - Cassandra's role: Madam Eva sees her (via the Tarokka gift/prophetic visions) as a potential vessel to help restore the Fanes, possibly a future high priestess or another avatar/conduit for the Mountain Fane — this is Eva's hope, not a fixed fact.
+  - Cassandra's role: Madam Eva sees her (via the Tarokka gift/prophetic visions) as a potential vessel to help restore the Fanes, possibly a future high priestess or another avatar/conduit for the Mountain Fane — this is Eva's hope, not a fixed fact. *(2026-12-02 ideation: Cassandra is to be **offered** the ability to become an avatar; see [Campaign structure](campaign-structure.md).)*
 
 ## Timeline naming conventions
 
@@ -63,11 +71,16 @@ The Fanes are nature goddesses, each tied to a season, a time-domain (past/prese
 
   
 
+**REVISION (2026-12-02 ideation):** the Order of the Silver Dragon now acts as early as **Andral's era**, and [Reysatra](../npcs/reysatra.md) is one of Argonvost's first followers. This conflicts with the note above that Markovia turned a still-neutral Argonvost into an ally, and with the Silver Age call to arms "recruiting" Reysatra (item 3).
+  - **Preferred (a):** Argonvost and his order are active against Strahd from Andral's era. Markovia's role becomes winning the [Sun Sword](../items.md#the-sun-sword) from him or rallying him again after he had pulled back.
+  - **Alternative (b):** Reysatra and a few early followers helped Andral while Argonvost himself stayed out; Markovia's conversion of Argonvost stands.
+  - Reysatra fought Strahd in **every** era (Andral, Markovia, [Lugdana](../npcs/lugdana.md)), as one of the few constant opponents through his returns, so Strahd knows her well.
+
 1.  **Andrel's Reprieve — Strahd's 1st vampire death.** Saint Andrew kills Strahd using personal knowledge of his weaknesses (they knew each other before). Andrew's bones remain in Vallaki, which becomes important later. Ushers in a period of peace; likely when Vallaki grows into Barovia's largest settlement. Mists have not yet rolled in.
 2.  **Markovia's Reprieve — Strahd's 2nd vampire death.** Saint Markovia (Tatiana's 2nd major reincarnation — see [Tatiana / Ireena reincarnation lineage](#tatiana--ireena-reincarnation-lineage)) convinces Argonvost to act; he arms her with the **[Sun Sword](../items.md#the-sun-sword)** (kept inside the Amber Temple), after she proves herself worthy. She kills Strahd. An uneasy "**weary peace**" follows — unlike Andrew's death, people know he could return, they just don't know how or why. Her remains are later brought to Krezk, which protects that location from Strahd's future revenge.
 3.  **Argonvost & the Silver Dragon Knights are slaughtered** when Strahd returns (a "2.5," not a true death). Because Argonvost's remains are kept as a trophy in Castle Ravenloft rather than consecrated ground, Strahd is able to target and destroy the order directly. [Reysatra](../npcs/reysatra.md) and Argonvost survive the Markovia-era fight but are killed in this later reprisal.
       
-      - **The Silver Age (interim era):** a survived-and-recovering Argonvost issues a call to arms that eventually recruits Reysatra. He begins quietly dissipating Amber Shards out of the Temple to dilute its concentration of dark power — secretly [Madam Eva](../npcs/madam-eva.md)'s idea, which she lets him believe is his own, since her real goal is extracting the Spring Fane piece by piece. Whether Argonvost and Katarina/Madam Eva had a personal history (courtly acquaintance, possibly an unconsummated romance) is optional/undecided.
+      - **The Silver Age (interim era):** a survived-and-recovering Argonvost issues a call to arms that eventually recruits Reysatra *(superseded 2026-12-02: she was already one of his first followers; see the REVISION above)*. He begins quietly dissipating Amber Shards out of the Temple to dilute its concentration of dark power — secretly [Madam Eva](../npcs/madam-eva.md)'s idea, which she lets him believe is his own, since her real goal is extracting the Spring Fane piece by piece. Whether Argonvost and Katarina/Madam Eva had a personal history (courtly acquaintance, possibly an unconsummated romance) is optional/undecided.
       - **"Soul Trap Discovery" (unresolved):** during this era, Barovia's people are proposed to begin realizing souls of the dead aren't properly departing the demiplane. The original discovery method (tied to consecrated bone-sites) was self-identified as chronologically inconsistent and left open — "further research of the bones" TBD.
       - **Berez's ruin:** explicitly NOT Argonvost/Strahd razing Berez in revenge on Markovia (rejected). Instead: **[Baba Lysaga](../npcs/baba-lysaga.md) performs a ritual sacrifice, using Berez as fuel to resurrect Strahd** after Markovia's kill, further depleting the Spring Fane's power she already holds captive — explaining both her present weakness and Berez's eventual ruin. (Reference-only, not adopted: raw-module Marina/Berez backstory, and a Dragnacarta/MandyMod alternative involving Strahd's bride Patrona originating from Berez — neither is canon.)
       - Post-resurrection Strahd (this era) becomes notably more cunning: kills Argonvost and destroys the order; destroys historical knowledge of his mortal/early-vampire self (this is why the [Tome of Strahd](tome-of-strahd.md) survived only by being hidden somewhere even he couldn't find it); builds his spy network; begins isolating settlements; starts subjugating Barovia's werewolves into service rather than them being independently aligned with him.
@@ -110,11 +123,13 @@ The Fanes are nature goddesses, each tied to a season, a time-domain (past/prese
 - [Argonvost](../npcs/argonvost.md)
 - [Ireena Kolyana](../npcs/ireena-kolyana.md)
 - [Madam Eva](../npcs/madam-eva.md)
+- [Reysatra](../npcs/reysatra.md)
 - [Strahd von Zarovich](../npcs/strahd-von-zarovich.md)
 - [Strahd's Brides](../npcs/strahds-brides.md)
 - [The Martikov Family](../npcs/the-martikov-family.md)
 - [Void Child - Khirad, the Star of Secrets](../npcs/khirad.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](campaign-structure.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Conventions & canonicity rules](../conventions.md)
 

@@ -49,6 +49,7 @@ nav_order: 3
 - [Session 9 - Campfire Confessions & the Woodcutter's Bride](../sessions/s09.md)
 - [Gertruda Stiegler](../npcs/gertruda-stiegler.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](../lore/campaign-structure.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
 - [Open questions](../open-questions.md)

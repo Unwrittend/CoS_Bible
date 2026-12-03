@@ -68,6 +68,7 @@ nav_order: 10
 - [Strahd von Zarovich](strahd-von-zarovich.md)
 - [Void Child - Khirad, the Star of Secrets](khirad.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](../lore/campaign-structure.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Strahd's motivations & the power struggle](../lore/strahd-motivations.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)

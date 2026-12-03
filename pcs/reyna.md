@@ -2,7 +2,7 @@
 title: "Reyna"
 name: "Reyna"
 type: "pc"
-status: "canon"
+status: "mixed"
 last-session: 11.5
 parent: "Player Characters"
 nav_order: 6
@@ -29,6 +29,8 @@ nav_order: 6
 6.  11.5 - In Vallaki, sent [Ireena](../npcs/ireena-kolyana.md) to distract the guards and went with [Lyasra](lyasra.md) and Gen to the Blue Water Inn. Knocked out a guard of the watch who wanted to take them in for bribery and breaking in, took a silver longknife off him, and broke down the inn's door. **Lost an eye** to a crossbow-wielding clown inside and went down; Lyasra healed her. Her Divine Sense found St. Andral's Church hallowed (a warmth she'd not felt in Barovia) but felt it flicker out for a moment. Tried to handcuff "Ireena" (really [Cassandra](cassandra-priam.md)) to a pew, which Cassandra refused, and slept on a front pew waiting to speak with [Father Lucien](../npcs/father-lucien-petrovich.md).
 
   
+
+**Fane tie \[IDEA — NONCANONICAL\] (*Ideation recap: Fanes, PCs & [Strahd](../npcs/strahd-von-zarovich.md)*, 2026-12-02):** tied to the **Summer Fane**, the warrior goddess of the present, matching Reyna's warlike, act-now streak. The druids and werewolves feel the Summer Fane's presence around her; werewolves can smell her, and she smells like them. Endgame: she may be offered the chance to become the Summer Fane's vessel. The GMs call this the weakest of the links. See [Campaign structure](../lore/campaign-structure.md).
 
 <!-- backlinks:start -->
 
@@ -64,6 +66,8 @@ nav_order: 6
 - [The Woodcutter's Bride (Ludmilla)](../npcs/woodcutters-bride.md)
 - [Von Richten](../npcs/von-richten.md)
 - [Yeska](../npcs/yeska.md)
+- [Campaign structure: the three stories](../lore/campaign-structure.md)
+- [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
 - [Changelog](../changelog.md)

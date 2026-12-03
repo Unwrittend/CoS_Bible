@@ -2,7 +2,7 @@
 title: "Lyasra"
 name: "Lyasra"
 type: "pc"
-status: "canon"
+status: "mixed"
 last-session: 11.5
 parent: "Player Characters"
 nav_order: 1
@@ -67,6 +67,8 @@ Why say three words when one will do.
     3.  11.0 - Spotted the refugees' infestation (natural 20 Perception). Cast *purify food and drink* through her feather on one of [Morgantha](../npcs/morgantha.md)'s pies and felt something push back hard; left winded and drowsy, she resisted sleep on a natural 20. Refused [Cassandra](cassandra-priam.md)'s wine.
     4.  11.5 - Noticed the gate guard writing on a scroll. Clashed with [Reyna](reyna.md) over money and being called "cleric." Carried [Gen](../npcs/gen.md) as her "buddy" and tracked the Blue Water Inn by smell (garlic everywhere). Talked a guard round by claiming they were from Krezk, then watched Reyna knock him out and get shot at the inn. Complimented the clown, healed Reyna, and led the way to St. Andral's Church. Froze on seeing [Father Lucien](../npcs/father-lucien-petrovich.md)'s vestments and stayed on guard; asked [Yeska](../npcs/yeska.md) for sanctuary.
 
+**Fane tie \[IDEA — NONCANONICAL\] (*Ideation recap: Fanes, PCs & [Strahd](../npcs/strahd-von-zarovich.md)*, 2026-12-02):** tied to the **Winter Fane** (death & rebirth). The angel she seeks is [the Deva](../npcs/the-deva.md), which wears [Reysatra](../npcs/reysatra.md)'s body and offers to make her, in effect, a vampire in its service toward defeating Strahd and freeing Barovia. Endgame: she may be offered the chance to become the Winter Fane's vessel. See [Campaign structure](../lore/campaign-structure.md).
+
 <!-- backlinks:start -->
 
 ---
@@ -87,8 +89,11 @@ Why say three words when one will do.
 - [Theren](theren.md)
 - [Gen](../npcs/gen.md)
 - [Morgantha](../npcs/morgantha.md)
+- [The Deva of St. Markovia's Abbey](../npcs/the-deva.md)
 - [Von Richten](../npcs/von-richten.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](../lore/campaign-structure.md)
+- [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
 - [Changelog](../changelog.md)

@@ -25,6 +25,8 @@ A soul bottle that can carry [Reysatra](npcs/reysatra.md)'s soul out of Barovia.
 
   
 
+**REVISION (2026-12-02):** the Elder Evil identity in this entry (Khirad as Far Realm demigod) is **rejected (GM-confirmed)**. The shard is now a piece of a Fane, leaning Spring; see the [Void Child](npcs/khirad.md). The original text is kept below for history.
+
 A fragment of a larger amber framework — once part of the prison architecture of the Amber Temple. Amber is a magical insulator, resistant to all forms of energy, which means the entity sealed within leaks through only very slowly. That entity is [Khirad](npcs/khirad.md), the Star of Secrets: an Elder Evil, a Far Realm demigod, naturally curious, and deeply amused by the living. The shard has already begun its work on [Gaille](pcs/gaille.md) — the vestige's influence grows in stages, each acceptance of its gifts pulling her closer to transformation and toward the Amber Temple, where Khirad's full power (and full corruption) awaits. The end state of total acceptance: a perpetual frozen smile, a voice reduced to a whisper, and advantage on Intelligence checks paid for in humanity.
 
   
@@ -37,7 +39,7 @@ Khirad manifests itself as 'Void Child' to Gaille. Void child can only speak in 
 
   
 
-**\[IDEA — NONCANONICAL\] See the REVISION note under Void Child's [NPC entry](npcs/khirad.md) — Khirad/Void Child's identity as an Elder Evil vs. a corrupted Winter Fane remnant is unresolved.**
+**\[IDEA — NONCANONICAL\] See the REVISION note under Void Child's [NPC entry](npcs/khirad.md) — Khirad/Void Child's identity: Elder Evil rejected 2026-12-02; Spring Fane shard (leaning) vs. Winter Fane remnant is unresolved.**
 
 ### Cassandra – Dark One's Tarokka Deck
 
@@ -58,6 +60,8 @@ A feather from a celestial being — given to [Lyasra](pcs/lyasra.md) as part of
   
 
 *Key story stakes: What is the feather's relationship to whatever remains at the Abbey? The angel is fallen, so can Lyasra find her own faith strong enough to confront a fallen angel?*
+
+**\[IDEA — NONCANONICAL\]** *(*Ideation recap: Fanes, PCs & [Strahd](npcs/strahd-von-zarovich.md)*, 2026-12-02)* The angel is [the Deva](npcs/the-deva.md), wearing [Reysatra](npcs/reysatra.md)'s body. It will offer Lyasra the chance to become, in effect, a vampire in its service.
 
 ### Dismas — Tin Pendant
 
@@ -113,6 +117,10 @@ A bracelet of wolf fangs — thematically bound to [Jacob](pcs/jacob.md)'s lycan
 
 **Status: CANONICAL item (revealed in [Session 5.5](sessions/s05-5.md) — see Session Log below); the deeper lineage lore attached to it is idea-stage.** A silver bracelet with gemstones, found in [Ireena](npcs/ireena-kolyana.md)'s lockbox. New idea layered on: this item ties into the Tatiana reincarnation lineage (see Ireena/Tatiana entry, [Tatiana / Ireena reincarnation lineage](lore/cosmology.md#tatiana--ireena-reincarnation-lineage)) — its origin and who placed it with her as a child is deliberately left unresolved, per your stated preference for ambiguity over exposition.
 
+### The Larkwing Shield
+
+**\[IDEA — NONCANONICAL\]** *(*Ideation recap: Fanes, PCs & Strahd*, 2026-12-02)* An oak shield bearing the emblem of [Theren](pcs/theren.md)'s family. [Reysatra](npcs/reysatra.md) gave it to an ancestor of [Baron Vargas](npcs/baron-vargas-volokovich.md) during the fight alongside Saint Andral against [Strahd](npcs/strahd-von-zarovich.md), because the Volokoviches were allied with the Order of the Silver Dragon. Where it is now is undecided. The party is in Vallaki, so it could surface for Theren there.
+
 ## Other Items
 
 ### Belinda
@@ -145,7 +153,9 @@ Doll that houses the soul of [Mad Mary](npcs/mad-mary.md)'s miscarried first dau
 - [Cassandra Priam](pcs/cassandra-priam.md)
 - [Gaille](pcs/gaille.md)
 - [Lyasra](pcs/lyasra.md)
+- [Theren](pcs/theren.md)
 - [Argonvost](npcs/argonvost.md)
+- [Baron Vargas Volokovich](npcs/baron-vargas-volokovich.md)
 - [Gen](npcs/gen.md)
 - [Gertruda Stiegler](npcs/gertruda-stiegler.md)
 - [Ireena Kolyana](npcs/ireena-kolyana.md)
@@ -154,13 +164,18 @@ Doll that houses the soul of [Mad Mary](npcs/mad-mary.md)'s miscarried first dau
 - [Mad Mary](npcs/mad-mary.md)
 - [Madam Eva](npcs/madam-eva.md)
 - [Rahadin](npcs/rahadin.md)
+- [Reysatra](npcs/reysatra.md)
 - [Saint Markovia](npcs/saint-markovia.md)
 - [Stanimir](npcs/stanimir.md)
 - [Strahd von Zarovich](npcs/strahd-von-zarovich.md)
 - [Strahd's Brides](npcs/strahds-brides.md)
+- [The Deva of St. Markovia's Abbey](npcs/the-deva.md)
+- [Void Child - Khirad, the Star of Secrets](npcs/khirad.md)
 - [Von Richten](npcs/von-richten.md)
+- [Campaign structure: the three stories](lore/campaign-structure.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](lore/cosmology.md)
 - [Strahd's motivations & the power struggle](lore/strahd-motivations.md)
+- [Vallaki's noble houses](lore/vallaki-houses.md)
 - [Session 10 prep (partly played)](archive/s10-prep.md)
 - [Session 11 prep — Vallaki](prep/s11-vallaki.md)
 - [Session 9 prep (superseded)](archive/s09-prep.md)

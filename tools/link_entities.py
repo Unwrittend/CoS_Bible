@@ -86,6 +86,7 @@ TERMS = {
     "npcs/strahds-brides.md#anastrasya-karelova": ["Anastrasya Karelova", "Anastrasya", "Anastrasia"],
     "npcs/strahds-brides.md#volenta-popofsky": ["Volenta Popofsky", "Volenta", "Violetta"],
     "npcs/woodcutters-bride.md": ["Woodcutter's Bride"],
+    "npcs/the-deva.md": ["the Deva"],
     # Items
     "items.md#theren--hollow-dragons-tooth": ["Hollow Dragon's Tooth"],
     "items.md#gaille--amber-shard": ["Amber Shard"],
@@ -100,6 +101,7 @@ TERMS = {
                                                       "Amulet of Ravenkind"],
     "items.md#tatyanas-bracelet": ["Tatyana's Bracelet"],
     "items.md#belinda": ["Belinda"],
+    "items.md#the-larkwing-shield": ["Larkwing Shield", "Larkwing shield"],
     "lore/tome-of-strahd.md": ["Tome of Strahd"],
 }
 

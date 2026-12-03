@@ -79,7 +79,7 @@ The party chooses to **rest** at the Vistani camp or **infiltrate** Vallaki toni
       - Larger than Dragnacarta's road version (two werewolves and three wolves): more werewolves moving through the camp.
       - Kiril probably sends a trusted lieutenant rather than coming himself — the GMs don't want him dying here. A Dragnacarta "first Kiril encounter" is worth checking.
       - Michelle floated an OC sympathetic to Emil who wants to turn some of the children so they have a chance of retaking the pack. Chris is open to it but prefers Kiril raiding for the strongest children himself. Undecided.
-  - **Lycanthropy risk:** a PC bitten by a werewolf can be cursed with **evil lycanthropy** — unlike [Jacob](../pcs/jacob.md)'s, they begin to feel the hunger. Curing it requires a restoration spell, which **the Deva at Krezk** can provide — a deliberate time pressure.
+  - **Lycanthropy risk:** a PC bitten by a werewolf can be cursed with **evil lycanthropy** — unlike [Jacob](../pcs/jacob.md)'s, they begin to feel the hunger. Curing it requires a restoration spell, which **[the Deva](../npcs/the-deva.md) at Krezk** can provide — a deliberate time pressure.
   - **Rest cost:** the party can still long rest after the fight, but takes **one level of exhaustion** (disadvantage on ability checks). The GMs agreed losing the rest entirely was too harsh; the principle is that helping people should cost something.
   - **[Izek](../npcs/izek-strazani.md)'s response:** holds the gate (see his entry).
   - **The bones:** St. Andral's bones are stolen on the evening after the rest (wording in the transcript is ambiguous; the theft happens around this rest).

@@ -63,6 +63,8 @@ nav_order: 11
 
   
 
+**\[IDEA — NONCANONICAL\]** *(*Ideation recap: Fanes, PCs & Strahd*, 2026-12-02)* Strahd wants the Fanes' power to escape Barovia; see [Campaign structure](../lore/campaign-structure.md). He knows [Reysatra](reysatra.md) well, as one of the few who fought him every time he rose.
+
 <!-- backlinks:start -->
 
 ---
@@ -77,6 +79,11 @@ nav_order: 11
 - [Session 7 - Strix Encounter](../sessions/s07.md)
 - [Session 9 - Campfire Confessions & the Woodcutter's Bride](../sessions/s09.md)
 - [Session 10 - Pies, a Stolen Diary & the Vistani of Vallaki](../sessions/s10.md)
+- [Cassandra Priam](../pcs/cassandra-priam.md)
+- [Gaille](../pcs/gaille.md)
+- [Lyasra](../pcs/lyasra.md)
+- [Reyna](../pcs/reyna.md)
+- [Theren](../pcs/theren.md)
 - [Argonvost](argonvost.md)
 - [Arturi](arturi.md)
 - [Baba Lysaga](baba-lysaga.md)
@@ -95,12 +102,16 @@ nav_order: 11
 - [Milivoj](milivoj.md)
 - [Morgantha](morgantha.md)
 - [Rahadin](rahadin.md)
+- [Reysatra](reysatra.md)
 - [Saint Markovia](saint-markovia.md)
 - [Strahd's Brides](strahds-brides.md)
+- [The Deva of St. Markovia's Abbey](the-deva.md)
 - [The Martikov Family](the-martikov-family.md)
 - [The Woodcutter's Bride (Ludmilla)](woodcutters-bride.md)
+- [Void Child - Khirad, the Star of Secrets](khirad.md)
 - [Von Richten](von-richten.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](../lore/campaign-structure.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Strahd's motivations & the power struggle](../lore/strahd-motivations.md)
 - [The Tome of Strahd questline](../lore/tome-of-strahd.md)

@@ -2,7 +2,7 @@
 title: "Cassandra Priam"
 name: "Cassandra Priam"
 type: "pc"
-status: "canon"
+status: "mixed"
 last-session: 12
 parent: "Player Characters"
 nav_order: 2
@@ -84,6 +84,8 @@ Quirks:
 6.  11.5 - In the stockyard, with [Ireena](../npcs/ireena-kolyana.md)'s permission, used her Tarokka cards to disguise herself as Ireena (the Charlatan) and make the real Ireena invisible (a veiled woman). Followed to St. Andral's wearing Ireena's face and scolded [Reyna](reyna.md) for her "greenhorn behavior." Refused to let Reyna handcuff her (as "Ireena") to a pew; stays in the middle of the group instead.
 7.  12.0 - Cast a divination to find the taken refugee children: taking on an aspect of a raven, she saw them marching towards a den overlooking a mountain lake. Her familiar Lycius is now addicted to [Morgantha](../npcs/morgantha.md)'s dream pies.
 
+**Fane tie \[IDEA — NONCANONICAL\] (*Ideation recap: Fanes, PCs & [Strahd](../npcs/strahd-von-zarovich.md)*, 2026-12-02):** tied to the **Autumn Fane** through [Madam Eva](../npcs/madam-eva.md). She is offered the ability to become an avatar. See [Campaign structure](../lore/campaign-structure.md).
+
 <!-- backlinks:start -->
 
 ---
@@ -108,6 +110,7 @@ Quirks:
 - [Madam Eva](../npcs/madam-eva.md)
 - [Morgantha](../npcs/morgantha.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](../lore/campaign-structure.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Strahd's motivations & the power struggle](../lore/strahd-motivations.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)

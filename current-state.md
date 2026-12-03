@@ -39,6 +39,8 @@ nav_order: 2
 - [Ludmilla Vilisevic](npcs/strahds-brides.md#ludmilla-vilisevic) survived [Session 9](sessions/s09.md): a portal pulled her back to the castle. The party believes she is dead.
 - **Still [IDEA — NONCANONICAL]** from the [Session 12 prep](prep/s12-vallaki.md): [Izek](npcs/izek-strazani.md) holding the gate and leaving the refugees to die; Von Richten's alliance with the [Martikovs](npcs/the-martikov-family.md); the plan to move the bones out (day 2; orchestrated by [Anastrasya](npcs/strahds-brides.md#anastrasya-karelova), executed on the ground by [Escher](npcs/escher.md) from Henrik's house, per 2026-11-17 ideation) before they are gone on day 3, when Strahd attacks the Festival; [Vargas](npcs/baron-vargas-volokovich.md)'s festival parade.
 
+- **Campaign spine (2026-12-02 ideation, [IDEA — NONCANONICAL]):** three stories (the Fanes, the PCs, Strahd), with the PCs' stories first; each PC but [Theren](pcs/theren.md) tied to a Fane. See [Campaign structure](lore/campaign-structure.md). GM-confirmed the same day: the [Void Child](npcs/khirad.md) is not an Elder Evil, and [Reysatra](npcs/reysatra.md) is not a revenant.
+
 ## Where to look next
 
 - People: [NPCs](npcs/index.md) · [Player characters](pcs/index.md) · [Entity index](entity-index.md)

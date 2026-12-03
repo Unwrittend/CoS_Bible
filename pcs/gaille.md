@@ -2,7 +2,7 @@
 title: "Gaille"
 name: "Gaille"
 type: "pc"
-status: "canon"
+status: "mixed"
 last-session: 11
 parent: "Player Characters"
 nav_order: 5
@@ -28,6 +28,8 @@ nav_order: 5
 5.  10.0 - Picked up loose pages of [Stella Watcher](../npcs/stella-watcher.md)'s diary with Mage Hand. Met [Kasimir](../npcs/kasimir-velikov.md) at the Vistani camp; told him she's researching the Amber Temple and showed him her amber charm. **When Kasimir touched it, the amber flickered and turned noticeably more yellow — the first time it has ever reacted.** He asked to speak with her privately later; she deferred until after the [Arabelle](../npcs/arabelle.md) situation.
 6.  11.0 - Kasimir followed her to the refugee camp with his books for their "study appointment," which still hasn't happened. Her Void Child was fascinated by the parasites (images of a ghostly angelfish and swirling liquid). When she drew out [Belinda](../items.md#belinda) to comfort [Gen](../npcs/gen.md), she felt a longing — "the right place" — that was neither hers nor the Void Child's.
 
+**Fane tie \[IDEA — NONCANONICAL\] (*Ideation recap: Fanes, PCs & [Strahd](../npcs/strahd-von-zarovich.md)*, 2026-12-02):** tied to the **Spring Fane** (memory, past, pursuit of knowledge). Her [Void Child](../npcs/khirad.md) is leaning toward being a shard of the Spring Fane trying to relearn itself (Winter still possible; Elder Evil rejected). Endgame: she may be offered the chance to become the Spring Fane's vessel. See [Campaign structure](../lore/campaign-structure.md).
+
 <!-- backlinks:start -->
 
 ---
@@ -49,8 +51,11 @@ nav_order: 5
 - [Stella Watcher](../npcs/stella-watcher.md)
 - [Void Child - Khirad, the Star of Secrets](../npcs/khirad.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](../lore/campaign-structure.md)
+- [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
 - [Session 9 prep (superseded)](../archive/s09-prep.md)
+- [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)
 

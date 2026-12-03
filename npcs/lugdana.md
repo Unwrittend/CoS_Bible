@@ -47,6 +47,7 @@ nav_order: 28
 
 - [Session 9 - Campfire Confessions & the Woodcutter's Bride](../sessions/s09.md)
 - [Ismark the Great](ismark-the-great.md)
+- [Reysatra](reysatra.md)
 - [Stanimir](stanimir.md)
 - [Strahd's Brides](strahds-brides.md)
 - [The Martikov Family](the-martikov-family.md)

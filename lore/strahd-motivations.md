@@ -26,6 +26,8 @@ Cross-cutting: exerting dominance/superiority (revenge + claiming Ireena); enter
 
   
 
+**2026-12-02 ideation:** [Strahd](../npcs/strahd-von-zarovich.md) wants **the Fanes' power** (all of them, not only the Winter Fane via the [Heart of Darkness](../items.md#the-heart-of-darkness)) to escape Barovia. The Fanes are the campaign's power source, which both Strahd and the PCs may want; see [Campaign structure](campaign-structure.md). He also knows [Reysatra](../npcs/reysatra.md) well: she fought him in every era.
+
 **Cleaner restated model** (from *[Strahd](../npcs/strahd-von-zarovich.md)'s Fate*): Strahd has exactly two root motivations — (1) mastery of his own fate/destiny (freedom from the Dark Powers), and (2) a genuine love of entertainment/spectacle. Every other goal is downstream of one or both.
 
 ## Full profile notes cross-reference
@@ -79,6 +81,7 @@ Cross-cutting: exerting dominance/superiority (revenge + claiming Ireena); enter
 - [The Martikov Family](../npcs/the-martikov-family.md)
 - [Von Richten](../npcs/von-richten.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](campaign-structure.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 9 prep (superseded)](../archive/s09-prep.md)
 

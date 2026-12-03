@@ -97,6 +97,7 @@ The words slipped out of the bandit's mouth, sliding through the thick air into 
 - [Rahadin](rahadin.md)
 - [Von Richten](von-richten.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](../lore/campaign-structure.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
 - [Open questions](../open-questions.md)
 

@@ -38,11 +38,15 @@ nav_order: 27
 
 **Mentioned in:**
 
+- [Theren](../pcs/theren.md)
 - [Argonvost](argonvost.md)
 - [Baba Lysaga](baba-lysaga.md)
 - [Ireena Kolyana](ireena-kolyana.md)
 - [Lugdana](lugdana.md)
+- [Reysatra](reysatra.md)
+- [The Deva of St. Markovia's Abbey](the-deva.md)
 - [Key Items](../items.md)
+- [Campaign structure: the three stories](../lore/campaign-structure.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 9 prep (superseded)](../archive/s09-prep.md)

@@ -14,12 +14,12 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 
 | Name | Aliases | File | Status | Last session |
 | --- | --- | --- | --- | --- |
-| Cassandra Priam |  | [pcs/cassandra-priam.md](pcs/cassandra-priam.md) | canon | 12 |
-| Gaille |  | [pcs/gaille.md](pcs/gaille.md) | canon | 11 |
+| Cassandra Priam |  | [pcs/cassandra-priam.md](pcs/cassandra-priam.md) | mixed | 12 |
+| Gaille |  | [pcs/gaille.md](pcs/gaille.md) | mixed | 11 |
 | Jacob |  | [pcs/jacob.md](pcs/jacob.md) | canon |  |
-| Lyasra |  | [pcs/lyasra.md](pcs/lyasra.md) | canon | 11.5 |
-| Reyna |  | [pcs/reyna.md](pcs/reyna.md) | canon | 11.5 |
-| Theren |  | [pcs/theren.md](pcs/theren.md) | canon | 11 |
+| Lyasra |  | [pcs/lyasra.md](pcs/lyasra.md) | mixed | 11.5 |
+| Reyna |  | [pcs/reyna.md](pcs/reyna.md) | mixed | 11.5 |
+| Theren |  | [pcs/theren.md](pcs/theren.md) | mixed | 11 |
 
 ## NPCs
 
@@ -28,7 +28,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Alexei |  | [npcs/alexei.md](npcs/alexei.md) | canon | 10 |
 | Amogano |  | [npcs/amogano.md](npcs/amogano.md) | canon |  |
 | Arabelle |  | [npcs/arabelle.md](npcs/arabelle.md) | canon | 12 |
-| Argonvost |  | [npcs/argonvost.md](npcs/argonvost.md) | canon | 9 |
+| Argonvost |  | [npcs/argonvost.md](npcs/argonvost.md) | mixed | 9 |
 | Arrigal |  | [npcs/arrigal.md](npcs/arrigal.md) | canon | 10 |
 | Arturi |  | [npcs/arturi.md](npcs/arturi.md) | canon | 9 |
 | Baba Lysaga |  | [npcs/baba-lysaga.md](npcs/baba-lysaga.md) | mixed |  |
@@ -60,12 +60,13 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Ninthalor |  | [npcs/ninthalor.md](npcs/ninthalor.md) | canon |  |
 | Petrina Velikanova |  | [npcs/petrina-velikanova.md](npcs/petrina-velikanova.md) | canon |  |
 | Rahadin |  | [npcs/rahadin.md](npcs/rahadin.md) | mixed | 5 |
-| Reysatra |  | [npcs/reysatra.md](npcs/reysatra.md) | canon |  |
+| Reysatra |  | [npcs/reysatra.md](npcs/reysatra.md) | mixed |  |
 | Saint Markovia |  | [npcs/saint-markovia.md](npcs/saint-markovia.md) | canon |  |
 | Stanimir |  | [npcs/stanimir.md](npcs/stanimir.md) | canon | 9 |
 | Stella Watcher | Stella | [npcs/stella-watcher.md](npcs/stella-watcher.md) | mixed | 10 |
 | Strahd von Zarovich | Strahd, The Devil Strahd | [npcs/strahd-von-zarovich.md](npcs/strahd-von-zarovich.md) | mixed | 9 |
 | Strahd's Brides | Ludmilla, Anastrasya, Anastrasia, Volenta, Violetta | [npcs/strahds-brides.md](npcs/strahds-brides.md) | mixed | 9 |
+| The Deva of St. Markovia's Abbey | The Deva, Deva, the angel, the fallen angel, the Archangel | [npcs/the-deva.md](npcs/the-deva.md) | idea |  |
 | The Martikov Family | Martikovs, Mordakov, Mardikov, Urwin, Danika | [npcs/the-martikov-family.md](npcs/the-martikov-family.md) | mixed |  |
 | Victor Volokovich | Victor, Victor Vallakovich | [npcs/victor-volokovich.md](npcs/victor-volokovich.md) | mixed |  |
 | Violet Larkwing |  | [npcs/violet-larkwing.md](npcs/violet-larkwing.md) | canon |  |
@@ -113,6 +114,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 
 | Name | Aliases | File | Status | Last session |
 | --- | --- | --- | --- | --- |
+| Campaign structure: the three stories |  | [lore/campaign-structure.md](lore/campaign-structure.md) | idea |  |
 | Cosmology: Fanes, Strahd's deaths & the Silver Dragon |  | [lore/cosmology.md](lore/cosmology.md) | idea |  |
 | Strahd's motivations & the power struggle |  | [lore/strahd-motivations.md](lore/strahd-motivations.md) | idea |  |
 | The Tome of Strahd questline |  | [lore/tome-of-strahd.md](lore/tome-of-strahd.md) | idea |  |
