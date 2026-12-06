@@ -58,6 +58,7 @@ Was called by Argonvaust to protect the Amber Temple from evil. Reysatra volenta
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Strahd's motivations & the power struggle](../lore/strahd-motivations.md)
 - [Vallaki's noble houses](../lore/vallaki-houses.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)

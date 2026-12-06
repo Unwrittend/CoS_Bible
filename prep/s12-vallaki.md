@@ -94,6 +94,7 @@ nav_order: 1
 - [The Martikov Family](../npcs/the-martikov-family.md)
 - [Von Richten](../npcs/von-richten.md)
 - [Session 11 prep — Vallaki](s11-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](s13-escher-takes-ireena.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)

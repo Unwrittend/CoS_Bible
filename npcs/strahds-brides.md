@@ -96,6 +96,7 @@ nav_order: 39
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)

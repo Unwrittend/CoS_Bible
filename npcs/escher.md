@@ -25,6 +25,8 @@ nav_order: 47
 
 **Appearance** (from Chris's reference art, 2026-11-17): long gold hair, pointed ears, red eyes, a black ribbon at the throat, a wineglass in hand. In his bloodlust form: hair wild, fangs bared, blood down his chin.
 
+**\[IDEA — NONCANONICAL\] 2026-12-05 ideation (Chris and Pranav, developed with Claude):** in the fight at the coffin maker's house he tries to capture [Ireena](ireena-kolyana.md) to please [Strahd](strahd-von-zarovich.md), but grabs [Cassandra](../pcs/cassandra-priam.md) in her Ireena disguise and carries her off toward Strahd (suggested: in Strahd's black carriage, borrowed without leave). Strahd sees through it and humiliates him. See [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md).
+
 **Current narrative status:** Not yet encountered in play; his name hasn't been spoken at the table.
 
 ---
@@ -137,10 +139,13 @@ Ability scores, saving throws, skills, resistances, senses and languages are the
 
 **Mentioned in:**
 
+- [Cassandra Priam](../pcs/cassandra-priam.md)
 - [Henrik van der Voort](henrik-van-der-voort.md)
+- [Strahd von Zarovich](strahd-von-zarovich.md)
 - [Strahd's Brides](strahds-brides.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)

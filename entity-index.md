@@ -128,6 +128,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Session 10 prep (partly played) |  | [archive/s10-prep.md](archive/s10-prep.md) | idea |  |
 | Session 11 prep — Vallaki |  | [prep/s11-vallaki.md](prep/s11-vallaki.md) | mixed |  |
 | Session 12 prep — Vallaki, day one |  | [prep/s12-vallaki.md](prep/s12-vallaki.md) | idea |  |
+| Session 13+ prep — Escher takes "Ireena\ |  | [prep/s13-escher-takes-ireena.md](prep/s13-escher-takes-ireena.md) | idea |  |
 
 ## Reference
 

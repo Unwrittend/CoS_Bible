@@ -72,6 +72,7 @@ nav_order: 10
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Strahd's motivations & the power struggle](../lore/strahd-motivations.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Session 9 prep (superseded)](../archive/s09-prep.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)

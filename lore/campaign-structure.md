@@ -55,6 +55,7 @@ The Fanes are treated as a **wish-granter or power source** that whoever holds t
 - [The Deva of St. Markovia's Abbey](../npcs/the-deva.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](cosmology.md)
 - [Strahd's motivations & the power struggle](strahd-motivations.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 

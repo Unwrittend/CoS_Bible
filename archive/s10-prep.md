@@ -342,6 +342,7 @@ Each of these is also listed in [Open questions](../open-questions.md).
 - [Strahd's motivations & the power struggle](../lore/strahd-motivations.md)
 - [Vallaki's noble houses](../lore/vallaki-houses.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Session 9 prep (superseded)](s09-prep.md)
 - [Open questions](../open-questions.md)
 

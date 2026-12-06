@@ -86,6 +86,8 @@ Quirks:
 
 **Fane tie \[IDEA — NONCANONICAL\] (*Ideation recap: Fanes, PCs & [Strahd](../npcs/strahd-von-zarovich.md)*, 2026-12-02):** tied to the **Autumn Fane** through [Madam Eva](../npcs/madam-eva.md). She is offered the ability to become an avatar. See [Campaign structure](../lore/campaign-structure.md).
 
+**\[IDEA — NONCANONICAL\] 2026-12-05 ideation:** [Escher](../npcs/escher.md) captures her, mistaking her for [Ireena](../npcs/ireena-kolyana.md), and takes her to [Strahd](../npcs/strahd-von-zarovich.md). Strahd sees through the disguise but becomes interested in her as the Autumn Fane candidate. See [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md).
+
 <!-- backlinks:start -->
 
 ---
@@ -105,15 +107,18 @@ Quirks:
 - [Session 12 - The Stolen Bones](../sessions/s12.md)
 - [Lyasra](lyasra.md)
 - [Reyna](reyna.md)
+- [Escher Targolovich](../npcs/escher.md)
 - [Ireena Kolyana](../npcs/ireena-kolyana.md)
 - [Kasimir Velikov](../npcs/kasimir-velikov.md)
 - [Madam Eva](../npcs/madam-eva.md)
 - [Morgantha](../npcs/morgantha.md)
+- [Strahd von Zarovich](../npcs/strahd-von-zarovich.md)
 - [Key Items](../items.md)
 - [Campaign structure: the three stories](../lore/campaign-structure.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Strahd's motivations & the power struggle](../lore/strahd-motivations.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)

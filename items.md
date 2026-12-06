@@ -178,6 +178,7 @@ Doll that houses the soul of [Mad Mary](npcs/mad-mary.md)'s miscarried first dau
 - [Vallaki's noble houses](lore/vallaki-houses.md)
 - [Session 10 prep (partly played)](archive/s10-prep.md)
 - [Session 11 prep — Vallaki](prep/s11-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](prep/s13-escher-takes-ireena.md)
 - [Session 9 prep (superseded)](archive/s09-prep.md)
 - [Changelog](changelog.md)
 - [Current state](current-state.md)

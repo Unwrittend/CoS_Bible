@@ -106,6 +106,13 @@ nav_order: 4
   - Argonvost and Andral's era: preferred (a), active from then on, vs. alternative (b), only Reysatra and a few followers helped Andral.
   - Were the PCs with Fanes drawn into Barovia by them? (Implied by Theren being the only one who came by choice.)
 
+**From the Escher-captures-Cassandra idea (added 2026-12-05; see [Session 13+ prep — Escher takes "Ireena"](prep/s13-escher-takes-ireena.md)):**
+
+  - Where Strahd meets them: nearby on the road (suggested) or the Amber Temple.
+  - How long Cassandra's Tarokka disguise lasts.
+  - What the court does to Escher afterwards; does he turn informant?
+  - What happens in Vallaki (bones, Festival, children) while the party is away.
+
 **Encounters & tone:**
 
   

@@ -41,6 +41,8 @@ nav_order: 2
 
 - **Campaign spine (2026-12-02 ideation, [IDEA — NONCANONICAL]):** three stories (the Fanes, the PCs, Strahd), with the PCs' stories first; each PC but [Theren](pcs/theren.md) tied to a Fane. See [Campaign structure](lore/campaign-structure.md). GM-confirmed the same day: the [Void Child](npcs/khirad.md) is not an Elder Evil, and [Reysatra](npcs/reysatra.md) is not a revenant.
 
+- **Timeline speed-up (2026-12-05 ideation, [IDEA — NONCANONICAL]):** [Escher](npcs/escher.md) captures [Cassandra](pcs/cassandra-priam.md), mistaking her for [Ireena](npcs/ireena-kolyana.md), and Strahd confronts the party over the snubbed dinner. See [Session 13+ prep — Escher takes "Ireena"](prep/s13-escher-takes-ireena.md).
+
 ## Where to look next
 
 - People: [NPCs](npcs/index.md) · [Player characters](pcs/index.md) · [Entity index](entity-index.md)

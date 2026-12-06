@@ -59,6 +59,8 @@ nav_order: 11
 
 **[Session 9](../sessions/s09.md) note \[player theory, unconfirmed\]:** the party, discussing the Tarokka "lost soul" clue, floated the theory that the ally described (a "soul unmoored from its body, bound still to duty... a blade that does not know it has already fallen") could be Strahd's slain brother — i.e. that he "didn't actually die" in the way the myth says. This is party speculation prompted by [Reyna](../pcs/reyna.md)'s campfire story, not a GM-confirmed fact — flagging here so it isn't mistaken for established lore.
 
+**\[IDEA — NONCANONICAL\] 2026-12-05 — the snubbed dinner:** the party never answered the invitation from [Session 7](../sessions/s07.md). When [Escher](escher.md) brings him [Cassandra](../pcs/cassandra-priam.md) disguised as [Ireena](ireena-kolyana.md), Strahd meets the party, voices his disappointment at the snub, takes an interest in Cassandra (Autumn Fane) and re-issues the invitation with a date; the dinner carries the Winter Worm task-force offer. See [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md).
+
 **[IDEA — NONCANONICAL] 2026-09-19 — Strahd's active scheme:** his current concrete machination is obtaining the **[Heart of Darkness](../items.md#the-heart-of-darkness)** by slowly poisoning the Winter Worm at the bottom of Lake Zarovich. [Ludmilla](strahds-brides.md#ludmilla-vilisevic) runs this with [Baba Lysaga](baba-lysaga.md)'s help, via upstream runoff from the Luna River. He is escalating the dose during the party's time in Vallaki, and plans to send [Rahadin](rahadin.md) down to kill it. His offer to the party is a task force "to remove the foul presence poisoning Vallaki," rewarded with a favor, safe exit, and a vault item under magical contract. See [Strahd's Machination: Poisoning the Winter Worm](../archive/s10-prep.md#strahds-machination-poisoning-the-winter-worm) and [Strahd's Offer to the Party, the Bones of Saint Andral & the Brides](../archive/s10-prep.md#strahds-offer-to-the-party-the-bones-of-saint-andral--the-brides). An ideation draft of his own Tarokka reading is in [Strahd's Own Tarokka Reading (ideation draft, not canon)](../archive/s10-prep.md#strahds-own-tarokka-reading-ideation-draft-not-canon).
 
   
@@ -119,6 +121,7 @@ nav_order: 11
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Session 9 prep (superseded)](../archive/s09-prep.md)
 - [Changelog](../changelog.md)
 - [Conventions & canonicity rules](../conventions.md)
