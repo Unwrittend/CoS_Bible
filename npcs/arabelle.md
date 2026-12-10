@@ -2,7 +2,7 @@
 title: "Arabelle"
 name: "Arabelle"
 type: "npc"
-status: "canon"
+status: "mixed"
 last-session: 12
 parent: "NPCs"
 nav_order: 38
@@ -15,6 +15,8 @@ nav_order: 38
 **Role:** [Luvash](luvash.md)'s seven-year-old daughter
 
 **Current narrative status (canonical):** **Missing in Vallaki** since about 9 a.m. on her 7th birthday ([Session 10](../sessions/s10.md)), lost in the marketplace on the way to Blinsky's toy shop for a birthday doll. Madam Eva had asked the party to bring her a birthday letter and money ([Theren](../pcs/theren.md) carries the letter) and to buy her a doll. Who took her, and where she is now, is open ([Arabelle (undecided)](../archive/s10-prep.md#arabelle-undecided)). Still missing as of [Session 12](../sessions/s12.md); the party doesn't know where she is.
+
+**\[IDEA — NONCANONICAL\] 2026-12-09 ideation:** aloof and content with things as they are, with future sight that draws her to pivotal moments; she is in [Henrik](henrik-van-der-voort.md)'s house because she was drawn to the theft of St. Andral's bones. See [Session 13+ prep](../prep/s13-escher-takes-ireena.md#scene-setup-at-henriks-house).
 
 <!-- backlinks:start -->
 
@@ -32,6 +34,7 @@ nav_order: 38
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Session 9 prep (superseded)](../archive/s09-prep.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)

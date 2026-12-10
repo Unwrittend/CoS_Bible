@@ -39,6 +39,7 @@ nav_order: 45
 **Mentioned in:**
 
 - [Session 12 - The Stolen Bones](../sessions/s12.md)
+- [Escher Targolovich](escher.md)
 - [Father Lucien Petrovich](father-lucien-petrovich.md)
 - [Henrik van der Voort](henrik-van-der-voort.md)
 - [Isaac "Izek" Strazani](izek-strazani.md)

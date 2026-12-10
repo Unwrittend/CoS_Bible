@@ -72,6 +72,7 @@ nav_order: 4
 - [Strahd's motivations & the power struggle](../lore/strahd-motivations.md)
 - [Vallaki's noble houses](../lore/vallaki-houses.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)

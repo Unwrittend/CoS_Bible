@@ -27,7 +27,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | --- | --- | --- | --- | --- |
 | Alexei |  | [npcs/alexei.md](npcs/alexei.md) | canon | 10 |
 | Amogano |  | [npcs/amogano.md](npcs/amogano.md) | canon |  |
-| Arabelle |  | [npcs/arabelle.md](npcs/arabelle.md) | canon | 12 |
+| Arabelle |  | [npcs/arabelle.md](npcs/arabelle.md) | mixed | 12 |
 | Argonvost |  | [npcs/argonvost.md](npcs/argonvost.md) | mixed | 9 |
 | Arrigal |  | [npcs/arrigal.md](npcs/arrigal.md) | canon | 10 |
 | Arturi |  | [npcs/arturi.md](npcs/arturi.md) | canon | 9 |

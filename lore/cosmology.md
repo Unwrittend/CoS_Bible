@@ -131,6 +131,7 @@ The Fanes are nature goddesses, each tied to a season, a time-domain (past/prese
 - [Key Items](../items.md)
 - [Campaign structure: the three stories](campaign-structure.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Conventions & canonicity rules](../conventions.md)
 
 <!-- backlinks:end -->

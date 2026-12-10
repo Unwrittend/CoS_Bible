@@ -67,6 +67,8 @@ nav_order: 11
 
 **\[IDEA — NONCANONICAL\]** *(*Ideation recap: Fanes, PCs & Strahd*, 2026-12-02)* Strahd wants the Fanes' power to escape Barovia; see [Campaign structure](../lore/campaign-structure.md). He knows [Reysatra](reysatra.md) well, as one of the few who fought him every time he rose.
 
+**\[IDEA — NONCANONICAL\] 2026-12-09 ideation:** Chris wants Strahd in the party's faces and **truly hated**, a flat opposition (REVISION of the "not cartoonishly hateable" resonance above). He meets them just south of Vallaki with his black coach and wine, keeps calling [Cassandra](../pcs/cassandra-priam.md) "Tatiana," charms her for information about the Fanes, beats the party nearly to death if they attack, and sends them to bring him the Fanes' powers. Pitch: extending his hospitality to further lands. See [Session 13+ prep](../prep/s13-escher-takes-ireena.md#strahd).
+
 <!-- backlinks:start -->
 
 ---

@@ -43,6 +43,8 @@ nav_order: 2
 
 - **Timeline speed-up (2026-12-05 ideation, [IDEA — NONCANONICAL]):** [Escher](npcs/escher.md) captures [Cassandra](pcs/cassandra-priam.md), mistaking her for [Ireena](npcs/ireena-kolyana.md), and Strahd confronts the party over the snubbed dinner. See [Session 13+ prep — Escher takes "Ireena"](prep/s13-escher-takes-ireena.md).
 
+- **Rewind and Strahd's quest (2026-12-09 ideation, [IDEA — NONCANONICAL]):** the restart at Henrik's house becomes a Fane time rewind; Strahd meets the party south of Vallaki and sends them after the Fanes' powers. Same prep page.
+
 ## Where to look next
 
 - People: [NPCs](npcs/index.md) · [Player characters](pcs/index.md) · [Entity index](entity-index.md)

@@ -133,6 +133,8 @@ Ability scores, saving throws, skills, resistances, senses and languages are the
 
 ***Aggress.*** After Escher takes damage from an attack or spell, he moves up to half his speed toward the attacker.
 
+**\[IDEA — NONCANONICAL\] 2026-12-09 ideation:** at [Henrik](henrik-van-der-voort.md)'s house he openly plans the escape with the other vampires: in charge, inexperienced, nervous. He talks to "[Ireena](ireena-kolyana.md)" as if he knew her to get close enough to bite and grapple, knocks the real Ireena out but keeps [Cassandra](../pcs/cassandra-priam.md) alive, and runs to [Strahd](strahd-von-zarovich.md). He has already got St. Andral's bones with [Milivoj](milivoj.md)'s help. See [Session 13+ prep](../prep/s13-escher-takes-ireena.md#the-rewind-eschers-play-and-strahds-quest-2026-12-09).
+
 <!-- backlinks:start -->
 
 ---

@@ -27,6 +27,8 @@ nav_order: 41
 
 **[IDEA — NONCANONICAL] 2026-11-17 ideation:** the vampire in his house is [Escher](escher.md), not Anastrasya. Anastrasya orchestrates the bones plot; Escher executes it on the ground, setting the traps and moving the bones out.
 
+**\[IDEA — NONCANONICAL\] 2026-12-09 ideation:** a coward, but he doesn't want [Arabelle](arabelle.md) to die, so he has hidden her. See [Session 13+ prep](../prep/s13-escher-takes-ireena.md#scene-setup-at-henriks-house).
+
 <!-- backlinks:start -->
 
 ---
@@ -34,12 +36,14 @@ nav_order: 41
 **Mentioned in:**
 
 - [Session 12 - The Stolen Bones](../sessions/s12.md)
+- [Arabelle](arabelle.md)
 - [Escher Targolovich](escher.md)
 - [Father Lucien Petrovich](father-lucien-petrovich.md)
 - [Milivoj](milivoj.md)
 - [Strahd's Brides](strahds-brides.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)

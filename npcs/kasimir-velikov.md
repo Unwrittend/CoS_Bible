@@ -62,6 +62,7 @@ nav_order: 20
 - [The Tome of Strahd questline](../lore/tome-of-strahd.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)
 
