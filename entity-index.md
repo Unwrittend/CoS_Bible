@@ -15,7 +15,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Name | Aliases | File | Status | Last session |
 | --- | --- | --- | --- | --- |
 | Cassandra Priam |  | [pcs/cassandra-priam.md](pcs/cassandra-priam.md) | mixed | 12 |
-| Gaille |  | [pcs/gaille.md](pcs/gaille.md) | mixed | 11 |
+| Gaille |  | [pcs/gaille.md](pcs/gaille.md) | mixed | 11.5 |
 | Jacob |  | [pcs/jacob.md](pcs/jacob.md) | canon |  |
 | Lyasra |  | [pcs/lyasra.md](pcs/lyasra.md) | mixed | 11.5 |
 | Reyna |  | [pcs/reyna.md](pcs/reyna.md) | mixed | 11.5 |
@@ -47,19 +47,19 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Ireena Kolyana | Irena, Ireena, Irena Kolyana, Kolyan's daughter, Tatiana | [npcs/ireena-kolyana.md](npcs/ireena-kolyana.md) | mixed | 11.5 |
 | Ismark the Great | Ismark the Great | [npcs/ismark-the-great.md](npcs/ismark-the-great.md) | canon |  |
 | Isaac "Izek" Strazani | Isaac, Izek | [npcs/izek-strazani.md](npcs/izek-strazani.md) | mixed | 11 |
-| Kasimir Velikov | Kasimir, Casimir | [npcs/kasimir-velikov.md](npcs/kasimir-velikov.md) | canon | 11 |
-| Void Child - Khirad, the Star of Secrets | Void Child, Khirad, The Star of Secrets | [npcs/khirad.md](npcs/khirad.md) | mixed | 0 |
+| Kasimir Velikov | Kasimir, Casimir | [npcs/kasimir-velikov.md](npcs/kasimir-velikov.md) | canon | 11.5 |
+| Void Child - Khirad, the Star of Secrets | Void Child, Khirad, The Star of Secrets | [npcs/khirad.md](npcs/khirad.md) | mixed | 11.5 |
 | Lady Fiona Watcher | Fiona, Lady Watcher | [npcs/lady-fiona-watcher.md](npcs/lady-fiona-watcher.md) | mixed |  |
 | Lugdana | Lugdana | [npcs/lugdana.md](npcs/lugdana.md) | canon | 9 |
-| Luvash |  | [npcs/luvash.md](npcs/luvash.md) | canon | 11 |
+| Luvash |  | [npcs/luvash.md](npcs/luvash.md) | canon | 11.5 |
 | Mad Mary | Mary | [npcs/mad-mary.md](npcs/mad-mary.md) | canon | 1 |
 | Madam Eva | Eva | [npcs/madam-eva.md](npcs/madam-eva.md) | mixed |  |
 | Magda | Megna | [npcs/magda.md](npcs/magda.md) | canon | 11.5 |
 | Milivoj | Dobri, Dobrijov | [npcs/milivoj.md](npcs/milivoj.md) | mixed | 12 |
 | Morgantha |  | [npcs/morgantha.md](npcs/morgantha.md) | mixed | 12 |
 | Ninthalor |  | [npcs/ninthalor.md](npcs/ninthalor.md) | canon |  |
-| Petrina Velikanova |  | [npcs/petrina-velikanova.md](npcs/petrina-velikanova.md) | canon |  |
-| Rahadin |  | [npcs/rahadin.md](npcs/rahadin.md) | mixed | 5 |
+| Petrina Velikanova |  | [npcs/petrina-velikanova.md](npcs/petrina-velikanova.md) | canon | 11.5 |
+| Rahadin |  | [npcs/rahadin.md](npcs/rahadin.md) | mixed | 11.5 |
 | Reysatra |  | [npcs/reysatra.md](npcs/reysatra.md) | mixed |  |
 | Saint Markovia |  | [npcs/saint-markovia.md](npcs/saint-markovia.md) | canon |  |
 | Stanimir |  | [npcs/stanimir.md](npcs/stanimir.md) | canon | 9 |
@@ -108,6 +108,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Session 10 - Pies, a Stolen Diary & the Vistani of Vallaki |  | [sessions/s10.md](sessions/s10.md) | canon | 10 |
 | Session 11 - The Full Moon, the Wormy Refugees & Through the Gate |  | [sessions/s11.md](sessions/s11.md) | canon | 11 |
 | Session 11.5 - Welcome to Vallaki |  | [sessions/s11-5.md](sessions/s11-5.md) | canon | 11.5 |
+| Session 11.5b - Amber Books by Candlelight |  | [sessions/s11-5b.md](sessions/s11-5b.md) | canon | 11.5 |
 | Session 12 - The Stolen Bones |  | [sessions/s12.md](sessions/s12.md) | canon | 12 |
 
 ## Lore

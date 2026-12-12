@@ -8,7 +8,7 @@ nav_order: 2
 
 # Current state (after Session 12)
 
-*Hand-written summary, 2026-11-14, from [Session 12](sessions/s12.md). Update this page whenever a session is logged. The linked files are authoritative; this page is a pointer, not a source.*
+*Hand-written summary, 2026-11-14, from [Session 12](sessions/s12.md); updated 2026-12-12 with [Session 11.5b](sessions/s11-5b.md). Update this page whenever a session is logged. The linked files are authoritative; this page is a pointer, not a source.*
 
 ## Where the party is
 
@@ -25,7 +25,7 @@ nav_order: 2
 - **The refugees are infested with parasitic worms.** [Morgantha](npcs/morgantha.md)'s pies are suspect, but [Emeric](npcs/emeric.md) is infected without eating one, and the camp drinks from Lake Zarovich.
 - **[Stella Watcher](npcs/stella-watcher.md)**: the party has her diary and wants to rescue her.
 - **[Belinda](items.md#belinda)** felt she was "in the right place" in Vallaki (GM-only explanation below).
-- **[Kasimir](npcs/kasimir-velikov.md)'s private talk with [Gaille](pcs/gaille.md)** is still pending.
+- **[Kasimir](npcs/kasimir-velikov.md) and [Gaille](pcs/gaille.md) are research partners** ([Session 11.5b](sessions/s11-5b.md), the same night at St. Andral's): he seeks the Amber Temple, where his dead sister [Petrina](npcs/petrina-velikanova.md) studied, and wears her amber shard, which has begun sending him dreams: "search for my reflection in Vallaki." He says [Rahadin](npcs/rahadin.md) took her on [Strahd](npcs/strahd-von-zarovich.md)'s orders.
 - **Theren's missing gold:** the party took it (GM-confirmed). He doesn't know who did.
 
 ## GM-only (known to the GMs, not the party)

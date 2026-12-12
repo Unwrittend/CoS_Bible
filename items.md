@@ -39,6 +39,8 @@ Khirad manifests itself as 'Void Child' to Gaille. Void child can only speak in 
 
   
 
+**[Session 11.5b](sessions/s11-5b.md) (canonical):** [Kasimir](npcs/kasimir-velikov.md) calls the shards the Amber Temple's "books," and wears one himself ([Kasimir's Amber Bracelet](#kasimirs-amber-bracelet)). Gaille's Arcana check: the amber gives off abjuration magic and is a strong magical insulator, so with advanced enough magic it could hold memories, emotions or fragments of a person. The Void Child answered her musing with a vision of a pond, a woman in a spider web at its centre and people baptized in the web, then pointed at the shard; Gaille took it to mean the shards are linked like a web.
+
 **\[IDEA — NONCANONICAL\] See the REVISION note under Void Child's [NPC entry](npcs/khirad.md) — Khirad/Void Child's identity: Elder Evil rejected 2026-12-02; Spring Fane shard (leaning) vs. Winter Fane remnant is unresolved.**
 
 ### Cassandra – Dark One's Tarokka Deck
@@ -122,6 +124,10 @@ A bracelet of wolf fangs — thematically bound to [Jacob](pcs/jacob.md)'s lycan
 **\[IDEA — NONCANONICAL\]** *(*Ideation recap: Fanes, PCs & Strahd*, 2026-12-02)* An oak shield bearing the emblem of [Theren](pcs/theren.md)'s family. [Reysatra](npcs/reysatra.md) gave it to an ancestor of [Baron Vargas](npcs/baron-vargas-volokovich.md) during the fight alongside Saint Andral against [Strahd](npcs/strahd-von-zarovich.md), because the Volokoviches were allied with the Order of the Silver Dragon. Where it is now is undecided. The party is in Vallaki, so it could surface for Theren there.
 
 ## Other Items
+
+### Kasimir's Amber Bracelet
+
+**Canonical ([Session 11.5b](sessions/s11-5b.md)).** An amber shard on a bracelet that [Kasimir](npcs/kasimir-velikov.md) wears on his left arm. It was his sister [Petrina](npcs/petrina-velikanova.md)'s, and he kept it after [Strahd](npcs/strahd-von-zarovich.md) took her. For years it seemed to be only a keepsake. About three or four days before Session 11.5b it began sending him dreams of Petrina, who tells him there is a way to find her and to "search for my reflection in Vallaki." The [Void Child](npcs/khirad.md) stares at it, and when [Gaille](pcs/gaille.md) holds Kasimir's hand she can feel the Void Child, which she normally can't touch. Kasimir calls the shards the Amber Temple's "books." Likely why Gaille's amber flickered yellow at his touch in [Session 10](sessions/s10.md).
 
 ### Belinda
 

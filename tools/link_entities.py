@@ -90,6 +90,7 @@ TERMS = {
     # Items
     "items.md#theren--hollow-dragons-tooth": ["Hollow Dragon's Tooth"],
     "items.md#gaille--amber-shard": ["Amber Shard"],
+    "items.md#kasimirs-amber-bracelet": ["Kasimir's Amber Bracelet"],
     "items.md#cassandra--dark-ones-tarokka-deck": ["Dark One's Tarokka Deck"],
     "items.md#lyasra--devas-feather": ["Deva's Feather"],
     "items.md#dismas--tin-pendant": ["Tin Pendant"],

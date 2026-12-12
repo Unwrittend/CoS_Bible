@@ -4,7 +4,7 @@ name: "Void Child - Khirad, the Star of Secrets"
 aliases: ["Void Child", "Khirad", "The Star of Secrets"]
 type: "npc"
 status: "mixed"
-last-session: 0
+last-session: 11.5
 parent: "NPCs"
 nav_order: 9
 ---
@@ -44,6 +44,12 @@ nav_order: 9
 
 **REVISION (2026-12-02):** **The Elder Evil framing is rejected (GM-confirmed).** **\[IDEA — NONCANONICAL\]** *(*Ideation recap: Fanes, PCs & [Strahd](strahd-von-zarovich.md)*, 2026-12-02)* The GMs now lean toward the Void Child being a **shard of the Spring Fane** trying to relearn itself, which fits Spring's domain of memory and the past, and Gaille's pursuit of knowledge. It also fits existing ideation: the Spring Fane is sealed in amber in the Amber Temple, and [Madam Eva](madam-eva.md) has been extracting her piece by piece through [Argonvost](argonvost.md)'s shard-dispersal, so a shard reaching Gaille is one of those pieces. Its fear of and fascination with Madam Eva (her sister) still works. **The Winter Fane version remains possible.** Nothing told to the players so far contradicts the Spring version. Still to check: the Elder Evil wording in Gaille's [Amber Shard](../items.md#gaille--amber-shard) entry and [Session 0.5d](../sessions/s00-5d.md)'s Resin Shrine lore — this affects Gaille's item entry and [Session 0.5d](../sessions/s00-5d.md)'s established Miri/Resin Shrine/doroq lore either way. See [Cosmology](../lore/cosmology.md) for the full Fanes mythology this ties into.
 
+**[Session 11.5b](../sessions/s11-5b.md) (canonical):**
+
+  - The Void Child stared at [Kasimir](kasimir-velikov.md)'s left arm, where he wears [Petrina](petrina-velikanova.md)'s amber shard. When [Gaille](../pcs/gaille.md) held Kasimir's hand and moved it towards the Void Child, she felt resistance: the first time it has been tangible to her. It sang Petrina's dream-words, "search for my reflection in Vallaki," in Gaille's mind as Kasimir spoke them.
+  - When Gaille wondered whether a shard's original contents are overwritten or added to, it lit up and conjured an illusion: a pond with a woman at its centre in a spider web, and people walking into the pond to be baptized in the web. It pointed at the shard and gave a thumbs up. This matches the Spring Fane's imagery (swamp, spider, communal memory-baptism) in [Cosmology](../lore/cosmology.md), which supports the Spring leaning. Gaille doesn't know the Fanes' lore.
+  - **Naming note:** Kasimir listed **Khirad, the Star of Secrets** among the beings Petrina met at the Amber Temple, and Gaille's History check recalled Khirad, from an in-world text, as an Elder Evil from the Far Realm. In play the name was never tied to the Void Child. Whether this file should still carry the Khirad name is an open question (see [Open questions](../open-questions.md)).
+
 <!-- backlinks:start -->
 
 ---
@@ -52,7 +58,9 @@ nav_order: 9
 
 - [Session 0.5d - Pursuit of Knowledge](../sessions/s00-5d.md)
 - [Session 11 - The Full Moon, the Wormy Refugees & Through the Gate](../sessions/s11.md)
+- [Session 11.5b - Amber Books by Candlelight](../sessions/s11-5b.md)
 - [Gaille](../pcs/gaille.md)
+- [Kasimir Velikov](kasimir-velikov.md)
 - [Key Items](../items.md)
 - [Campaign structure: the three stories](../lore/campaign-structure.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)

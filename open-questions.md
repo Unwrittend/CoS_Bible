@@ -60,7 +60,7 @@ nav_order: 4
   - **(Added 2026-10-14)** Arabelle's clairvoyance: a Vistani gift (shared with [Madam Eva](npcs/madam-eva.md)?), and did it pull her to the den or did she follow a vision? Could it reach the party (a dream, [Cassandra](pcs/cassandra-priam.md)'s cards) as a way to find her?
   - **(Added 2026-10-14)** Why does Henrik host the spawn (threatened, paid, protecting someone)? Who do they answer to — [Anastrasya](npcs/strahds-brides.md#anastrasya-karelova)? *(2026-11-17 ideation: the vampire there is [Escher](npcs/escher.md), executing Anastrasya's plan.)* What clues lead the party to the shop, and what would make the spawn notice Arabelle (her scent, growing hunger, the bones arriving)?
   - ~~**(Added 2026-09-24)** The Vistani camp near Vallaki — encounter still unplanned.~~ **Played in Session 10.**
-  - **(Added Session 10)** Why did Gaille's amber react to Kasimir? What does he want to discuss privately?
+  - ~~**(Added Session 10)** Why did Gaille's amber react to Kasimir? What does he want to discuss privately?~~ **Answered in [Session 11.5b](sessions/s11-5b.md):** the private talk was about the Amber Temple, and Kasimir wears an amber shard of his own ([Kasimir's Amber Bracelet](items.md#kasimirs-amber-bracelet)), the likeliest cause of the reaction.
   - ~~**(Added Session 10)** Who took [Theren](pcs/theren.md)'s gold?~~ **Resolved (GM-confirmed):** the rest of the party, while he was with Eliza. Theren still doesn't know.
   - **(Added Session 10)** How does [Reyna](pcs/reyna.md) know [Ludmilla](npcs/strahds-brides.md#ludmilla-vilisevic) survived? Log the source if there is one.
   - ~~**(Added Session 10)** Where did Eliza go?~~ **Resolved (GM-confirmed):** to Castle Ravenloft; she is Strahd's spy. The party doesn't know.
@@ -94,8 +94,18 @@ nav_order: 4
   - Did Lyasra's *purify food and drink* work on the pie, and what pushed back against it?
   - Do the treated refugees (Emeric, [Magda](npcs/magda.md), [Gen](npcs/gen.md)) stay cured? What happens to the rest of the camp tonight, and to Gen's father?
   - ~~Why did [Belinda](items.md#belinda) feel she was "in the right place" in Vallaki?~~ **RESOLVED 2026-10-21 (GM-confirmed):** she sensed her sister [Gertruda](npcs/gertruda-stiegler.md), who is in hiding with [Von Richten](npcs/von-richten.md) as a carnival troupe. **Still open:** where in Vallaki the troupe is staying (RAW puts Rictavio and his wagon at the Blue Water Inn), what the troupe looks like to outsiders, and how and when the party, especially [Jacob](pcs/jacob.md), finds them.
-  - Did Kasimir follow the party into Vallaki?
+  - ~~Did Kasimir follow the party into Vallaki?~~ **Yes:** he spent the night at St. Andral's with them ([Session 11.5b](sessions/s11-5b.md)).
   - What do the Void Child's angelfish and swirling-liquid images mean?
+
+**From [Session 11.5b](sessions/s11-5b.md) (added 2026-12-12):**
+
+  - What or who is Petrina's "reflection in Vallaki," and why did the Void Child sing the same words?
+  - What woke Kasimir's shard three or four days before the talk? (Meeting Gaille in [Session 10](sessions/s10.md) is the obvious candidate; timing unconfirmed.)
+  - Is the dream-Petrina stored in the shard, reaching through it, or something wearing her memory? How does that square with her being a banshee in the Castle Ravenloft catacombs?
+  - Is "Xanther" Exethanter? He was "a friend of Strahd."
+  - Is Kasimir's account of Petrina's death (taken by Rahadin on Strahd's orders) the whole truth?
+  - Does the web-and-pond vision confirm the Void Child as the Spring Fane's shard? Are all the shards linked?
+  - Khirad was named in play as a separate Amber Temple being and, per Gaille's source, an Elder Evil. Is the Void Child still "Khirad," or are they two beings?
 
 **From the Fanes/PCs/Strahd ideation recap (added 2026-12-02):**
 
