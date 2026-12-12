@@ -3,7 +3,7 @@ title: "Luvash"
 name: "Luvash"
 type: "npc"
 status: "canon"
-last-session: 11
+last-session: 11.5
 parent: "NPCs"
 nav_order: 35
 ---
@@ -24,6 +24,8 @@ nav_order: 35
 
 **[Session 11](../sessions/s11.md) (canonical):** Hosted the party at dinner. Explained the camp's full-moon tradition: "sleepovers," with every child roped at the waist to the tent's center and the able-bodied keeping watch. "You never know what will come in the night."
 
+**[Session 11.5b](../sessions/s11-5b.md) (canonical):** [Kasimir](kasimir-velikov.md) told [Gaille](../pcs/gaille.md) he travels with Luvash.
+
 <!-- backlinks:start -->
 
 ---
@@ -32,6 +34,7 @@ nav_order: 35
 
 - [Session 10 - Pies, a Stolen Diary & the Vistani of Vallaki](../sessions/s10.md)
 - [Session 11 - The Full Moon, the Wormy Refugees & Through the Gate](../sessions/s11.md)
+- [Session 11.5b - Amber Books by Candlelight](../sessions/s11-5b.md)
 - [Theren](../pcs/theren.md)
 - [Alexei](alexei.md)
 - [Arabelle](arabelle.md)

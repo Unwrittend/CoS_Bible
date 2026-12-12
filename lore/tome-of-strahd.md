@@ -32,8 +32,8 @@ An artifact resembling [Strahd](../npcs/strahd-von-zarovich.md)'s own diary/jour
 
   
 
-  - **[Casimir](../npcs/kasimir-velikov.md) Velikov** — leads toward [Petrina](../npcs/petrina-velikanova.md)'s spirit (the "lost soul" from the Nine-of-Glyphs clue), who can point either directly toward knowledge of the Tome or toward Casimir himself, who then points toward the Volokovich mansion.
-  - **[Lady Fiona Watcher](../npcs/lady-fiona-watcher.md) / Stella** — Stella's madness is an alternate "lost soul" lead, requiring the party to parse sense out of her ravings. Ties less cleanly into the wider Vallaki plot than the Casimir/Petrina branch.
+  - **[Casimir](../npcs/kasimir-velikov.md) Velikov** — leads toward [Patrina](../npcs/patrina-velikovna.md)'s spirit (the "lost soul" from the Nine-of-Glyphs clue), who can point either directly toward knowledge of the Tome or toward Casimir himself, who then points toward the Volokovich mansion.
+  - **[Lady Fiona Watcher](../npcs/lady-fiona-watcher.md) / Stella** — Stella's madness is an alternate "lost soul" lead, requiring the party to parse sense out of her ravings. Ties less cleanly into the wider Vallaki plot than the Casimir/Patrina branch.
   - **Victor Volokovich** — his established vanity (staring into ornate mirrors) organically points players toward the mirror. **Explicitly rejected:** making the mirror an overtly sentient, "basically Tom Riddle" manipulator whispering to him — too on-the-nose.
 
   
@@ -51,7 +51,7 @@ An artifact resembling [Strahd](../npcs/strahd-von-zarovich.md)'s own diary/jour
 - [Isaac "Izek" Strazani](../npcs/izek-strazani.md)
 - [Kasimir Velikov](../npcs/kasimir-velikov.md)
 - [Lady Fiona Watcher](../npcs/lady-fiona-watcher.md)
-- [Petrina Velikanova](../npcs/petrina-velikanova.md)
+- [Patrina Velikovna](../npcs/patrina-velikovna.md)
 - [Stella Watcher](../npcs/stella-watcher.md)
 - [Victor Volokovich](../npcs/victor-volokovich.md)
 - [Key Items](../items.md)

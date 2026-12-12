@@ -63,6 +63,7 @@ nav_order: 4
 - [Mad Mary](../npcs/mad-mary.md)
 - [Morgantha](../npcs/morgantha.md)
 - [Ninthalor](../npcs/ninthalor.md)
+- [Rahadin](../npcs/rahadin.md)
 - [Reysatra](../npcs/reysatra.md)
 - [The Deva of St. Markovia's Abbey](../npcs/the-deva.md)
 - [Violet Larkwing](../npcs/violet-larkwing.md)
