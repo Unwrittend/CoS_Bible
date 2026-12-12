@@ -66,7 +66,7 @@ nav_order: 10
 - [Lugdana](lugdana.md)
 - [Stanimir](stanimir.md)
 - [Strahd von Zarovich](strahd-von-zarovich.md)
-- [Void Child - Khirad, the Star of Secrets](khirad.md)
+- [Void Child](void-child.md)
 - [Key Items](../items.md)
 - [Campaign structure: the three stories](../lore/campaign-structure.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)

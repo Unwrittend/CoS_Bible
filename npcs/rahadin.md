@@ -32,7 +32,7 @@ nav_order: 19
 
 **Current narrative status:** Already met by the party — informed Ismark of Kolyan's death and his own ascension to "new Burgomaster" ([Session 5](../sessions/s05.md)).
 
-**[Session 11.5b](../sessions/s11-5b.md) (canonical, in Kasimir's telling):** [Kasimir](kasimir-velikov.md) named Rahadin as the one Strahd sent to take [Petrina](petrina-velikanova.md) away, "and all the rest." [Gaille](../pcs/gaille.md) now knows the name; the party hasn't connected him to the elf [Theren](../pcs/theren.md) glimpsed in [Session 3](../sessions/s03.md).
+**[Session 11.5b](../sessions/s11-5b.md) (canonical, in Kasimir's telling):** [Kasimir](kasimir-velikov.md) named Rahadin as the one Strahd sent to take [Patrina](patrina-velikovna.md) away, "and all the rest." [Gaille](../pcs/gaille.md) now knows the name; the party hasn't connected him to the elf [Theren](../pcs/theren.md) glimpsed in [Session 3](../sessions/s03.md).
 
   
 
@@ -52,7 +52,7 @@ nav_order: 19
 - [Dismas](dismas.md)
 - [Ernest Larnack](ernest-larnack.md)
 - [Kasimir Velikov](kasimir-velikov.md)
-- [Petrina Velikanova](petrina-velikanova.md)
+- [Patrina Velikovna](patrina-velikovna.md)
 - [Strahd von Zarovich](strahd-von-zarovich.md)
 - [Strahd's Brides](strahds-brides.md)
 - [Key Items](../items.md)

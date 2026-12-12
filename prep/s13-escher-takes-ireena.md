@@ -72,7 +72,7 @@ Speed up the timeline and make the party's choices simpler, so the players make 
   - **Alternate-timeline idea** (Chris and Michelle): this may be an alternate timeline where some things went differently. Kept as an idea, not developed.
   - **The vision:** each player gets a brief moment of perception of their own connection to things, with **one action** each, so everyone gets screen time and something to react to. [Theren](../pcs/theren.md), who has no Fane, gets **a view of his sister [Reysatra](../npcs/reysatra.md)** instead.
   - **Framing:** the players find themselves in a Tarokka card. Which card and which time-domain (past, present or future) is undecided.
-  - **Leaning: the Spring Fane (past)**, centred on [Gaille](../pcs/gaille.md)'s [Void Child](../npcs/khirad.md): the Void Child surrounded by its voices, for the players to interact with. This matches the Gaille–Spring tie in [Campaign structure](../lore/campaign-structure.md). Chris notes the link between Spring and a rewind is a bit tenuous; the fallback is to refer to it simply as "the time vision."
+  - **Leaning: the Spring Fane (past)**, centred on [Gaille](../pcs/gaille.md)'s [Void Child](../npcs/void-child.md): the Void Child surrounded by its voices, for the players to interact with. This matches the Gaille–Spring tie in [Campaign structure](../lore/campaign-structure.md). Chris notes the link between Spring and a rewind is a bit tenuous; the fallback is to refer to it simply as "the time vision."
   - **The Spring Fane's voice** would speak in an archaic, first-person style ("I am here," "we are to get there again") full of double meanings that hint at one of the players being there.
 
 ### Variant: four talking vestiges

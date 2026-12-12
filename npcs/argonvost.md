@@ -49,7 +49,7 @@ nav_order: 18
 - [Madam Eva](madam-eva.md)
 - [Reysatra](reysatra.md)
 - [Saint Markovia](saint-markovia.md)
-- [Void Child - Khirad, the Star of Secrets](khirad.md)
+- [Void Child](void-child.md)
 - [Key Items](../items.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Session 9 prep (superseded)](../archive/s09-prep.md)

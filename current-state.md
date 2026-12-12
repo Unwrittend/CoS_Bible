@@ -25,7 +25,7 @@ nav_order: 2
 - **The refugees are infested with parasitic worms.** [Morgantha](npcs/morgantha.md)'s pies are suspect, but [Emeric](npcs/emeric.md) is infected without eating one, and the camp drinks from Lake Zarovich.
 - **[Stella Watcher](npcs/stella-watcher.md)**: the party has her diary and wants to rescue her.
 - **[Belinda](items.md#belinda)** felt she was "in the right place" in Vallaki (GM-only explanation below).
-- **[Kasimir](npcs/kasimir-velikov.md) and [Gaille](pcs/gaille.md) are research partners** ([Session 11.5b](sessions/s11-5b.md), the same night at St. Andral's): he seeks the Amber Temple, where his dead sister [Petrina](npcs/petrina-velikanova.md) studied, and wears her amber shard, which has begun sending him dreams: "search for my reflection in Vallaki." He says [Rahadin](npcs/rahadin.md) took her on [Strahd](npcs/strahd-von-zarovich.md)'s orders.
+- **[Kasimir](npcs/kasimir-velikov.md) and [Gaille](pcs/gaille.md) are research partners** ([Session 11.5b](sessions/s11-5b.md), the same night at St. Andral's): he seeks the Amber Temple, where his dead sister [Patrina](npcs/patrina-velikovna.md) studied, and wears her amber shard, which has begun sending him dreams: "search for my reflection in Vallaki." He says [Rahadin](npcs/rahadin.md) took her on [Strahd](npcs/strahd-von-zarovich.md)'s orders.
 - **Theren's missing gold:** the party took it (GM-confirmed). He doesn't know who did.
 
 ## GM-only (known to the GMs, not the party)
@@ -35,11 +35,12 @@ nav_order: 2
 - The guard [Reyna](pcs/reyna.md) knocked out was [Milivoj](npcs/milivoj.md)'s brother [Dobri](npcs/milivoj.md#dobri). **He is dead, killed by [Von Richten](npcs/von-richten.md)** (GM-confirmed 2026-11-14); the method is deliberately left open.
 - [Belinda](items.md#belinda)'s "right place" is her sister [Gertruda](npcs/gertruda-stiegler.md), who is in hiding with [Von Richten](npcs/von-richten.md) as a carnival troupe (GM-confirmed 2026-10-21).
 - [Escher](npcs/escher.md), [Strahd](npcs/strahd-von-zarovich.md)'s newest consort, was the one watching [Reyna](pcs/reyna.md)'s attack at the Blue Water Inn (GM-confirmed 2026-11-17; the prep had said [Anastrasya](npcs/strahds-brides.md#anastrasya-karelova)).
+- **[Khirad](npcs/khirad.md) is in [Kasimir](npcs/kasimir-velikov.md)'s amber shard**, and the [Void Child](npcs/void-child.md) is definitively a fragment of the Spring Fane, not Khirad (GM-confirmed 2026-12-11). Still **[IDEA — NONCANONICAL]**: Kasimir is the one who sold [Patrina](npcs/patrina-velikovna.md) out.
 - [Eliza](npcs/eliza.md) is [Strahd](npcs/strahd-von-zarovich.md)'s spy and went to Castle Ravenloft.
 - [Ludmilla Vilisevic](npcs/strahds-brides.md#ludmilla-vilisevic) survived [Session 9](sessions/s09.md): a portal pulled her back to the castle. The party believes she is dead.
 - **Still [IDEA — NONCANONICAL]** from the [Session 12 prep](prep/s12-vallaki.md): [Izek](npcs/izek-strazani.md) holding the gate and leaving the refugees to die; Von Richten's alliance with the [Martikovs](npcs/the-martikov-family.md); the plan to move the bones out (day 2; orchestrated by [Anastrasya](npcs/strahds-brides.md#anastrasya-karelova), executed on the ground by [Escher](npcs/escher.md) from Henrik's house, per 2026-11-17 ideation) before they are gone on day 3, when Strahd attacks the Festival; [Vargas](npcs/baron-vargas-volokovich.md)'s festival parade.
 
-- **Campaign spine (2026-12-02 ideation, [IDEA — NONCANONICAL]):** three stories (the Fanes, the PCs, Strahd), with the PCs' stories first; each PC but [Theren](pcs/theren.md) tied to a Fane. See [Campaign structure](lore/campaign-structure.md). GM-confirmed the same day: the [Void Child](npcs/khirad.md) is not an Elder Evil, and [Reysatra](npcs/reysatra.md) is not a revenant.
+- **Campaign spine (2026-12-02 ideation, [IDEA — NONCANONICAL]):** three stories (the Fanes, the PCs, Strahd), with the PCs' stories first; each PC but [Theren](pcs/theren.md) tied to a Fane. See [Campaign structure](lore/campaign-structure.md). GM-confirmed the same day: the [Void Child](npcs/void-child.md) is not an Elder Evil, and [Reysatra](npcs/reysatra.md) is not a revenant.
 
 - **Timeline speed-up (2026-12-05 ideation, [IDEA — NONCANONICAL]):** [Escher](npcs/escher.md) captures [Cassandra](pcs/cassandra-priam.md), mistaking her for [Ireena](npcs/ireena-kolyana.md), and Strahd confronts the party over the snubbed dinner. See [Session 13+ prep — Escher takes "Ireena"](prep/s13-escher-takes-ireena.md).
 

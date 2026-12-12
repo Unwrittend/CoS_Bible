@@ -3,7 +3,7 @@ title: "Kasimir Velikov"
 name: "Kasimir Velikov"
 aliases: ["Kasimir", "Casimir"]
 type: "npc"
-status: "canon"
+status: "mixed"
 last-session: 11.5
 parent: "NPCs"
 nav_order: 20
@@ -23,15 +23,15 @@ nav_order: 20
 
   
 
-  - Haunted by dreams sent by his dead sister [Petrina Velikanova](petrina-velikanova.md) (a banshee trapped in Castle Ravenloft's catacombs), whom he wants to resurrect. *(In play, [Session 11.5b](../sessions/s11-5b.md), the dreams come through her amber shard, which he wears. Whether she is also a banshee is untouched in play.)*
+  - Haunted by dreams sent by his dead sister [Patrina Velikovna](patrina-velikovna.md) (a banshee trapped in Castle Ravenloft's catacombs), whom he wants to resurrect. *(In play, [Session 11.5b](../sessions/s11-5b.md), the dreams come through her amber shard, which he wears. Whether she is also a banshee is untouched in play.)*
   - Nephew of the late Dusk Elf prince; cousin of Rahadin.
   - Core motivations (per raw material): Dusk Elf safety, and his sister's resurrection/redemption.
   - RP inspirations pitched: Doctor Strange, Sherlock Holmes, Spock, and the Twelfth Doctor.
-  - Twist for this campaign: Petrina's spirit is the "lost soul" referenced in the Nine-of-Glyphs Tarokka clue ("I see the ancient foe of an old and noble house. The lost soul will lead you to him"), and can lead the party either directly toward knowledge of the Tome of Strahd, or toward Casimir himself, who then points them at the Volokovich mansion — rather than simply handing the item over, which felt too anticlimactic. See [Tome of Strahd](../lore/tome-of-strahd.md).
+  - Twist for this campaign: Patrina's spirit is the "lost soul" referenced in the Nine-of-Glyphs Tarokka clue ("I see the ancient foe of an old and noble house. The lost soul will lead you to him"), and can lead the party either directly toward knowledge of the Tome of Strahd, or toward Casimir himself, who then points them at the Volokovich mansion — rather than simply handing the item over, which felt too anticlimactic. See [Tome of Strahd](../lore/tome-of-strahd.md).
 
   
 
-**Current narrative status:** Not yet encountered in play. **[Session 9](../sessions/s09.md) note:** the party independently theorized (unprompted, from [Reyna](../pcs/reyna.md)'s campfire story) that the Tarokka "ghost card" ally / lost soul could instead be [Strahd](strahd-von-zarovich.md)'s own slain brother rather than Petrina — see Strahd's entry. Both threads remain open; nothing has been confirmed in play either way.
+**Current narrative status:** Not yet encountered in play. **[Session 9](../sessions/s09.md) note:** the party independently theorized (unprompted, from [Reyna](../pcs/reyna.md)'s campfire story) that the Tarokka "ghost card" ally / lost soul could instead be [Strahd](strahd-von-zarovich.md)'s own slain brother rather than Patrina — see Strahd's entry. Both threads remain open; nothing has been confirmed in play either way.
 
 **[Session 10](../sessions/s10.md) (canonical):** Met at the Vistani camp outside Vallaki, sitting with [Luvash](luvash.md) and [Arrigal](arrigal.md). Pale-skinned, handsome, courtly; introduced himself as one of the few native elves left, of "an old, old kingdom of dusk elves." [Gaille](../pcs/gaille.md)'s History check: ancient texts mention a dusk-elf kingdom that was put to the slaughter and wiped off the map, after which dusk elves vanish from the historical record. [Theren](../pcs/theren.md) noticed his coloring resembles the elf he glimpsed during the [Session 3](../sessions/s03.md) zombie ambush (that elf was Rahadin — Kasimir's cousin; Theren hasn't made the connection). Kasimir was immediately taken with Gaille, called her a scholar of the Amber Temple and said he too seeks the temple's knowledge. When he touched her amber charm, it flickered and turned more yellow. He asked to speak with her privately later. Luvash and Arrigal grinned knowingly at his interest.
 
@@ -41,12 +41,14 @@ nav_order: 20
 
 **[Session 11.5b](../sessions/s11-5b.md) (canonical):** He was at St. Andral's Church with the party that night and finally had his private talk with Gaille, in a candlelit alcove. What he told her:
 
-  - He has sought the Amber Temple for a long time, believes it is in the mountains (Petrina found it in Mount Baratok), and calls its amber shards "books." Gaille is the first person he has met who knows of it.
-  - His sister [Petrina](petrina-velikanova.md) studied there under an archmagus she called "Xanther," who she said was a friend of [Strahd](strahd-von-zarovich.md). Fear kept Kasimir from going with her.
-  - Petrina is dead, taken by [Rahadin](rahadin.md) on Strahd's orders "with all the rest"; the surviving dusk elves are few and all men. They lived mainly at Berez and now move between the village of Barovia and Vallaki.
+  - He has sought the Amber Temple for a long time, believes it is in the mountains (Patrina found it in Mount Baratok), and calls its amber shards "books." Gaille is the first person he has met who knows of it.
+  - His sister [Patrina](patrina-velikovna.md) studied there under the archmagus Exethanter (he said "Xanther"; GM-confirmed 2026-12-11), whom she called a friend of [Strahd](strahd-von-zarovich.md). Fear kept Kasimir from going with her.
+  - Patrina is dead, taken by [Rahadin](rahadin.md) on Strahd's orders "with all the rest"; the surviving dusk elves are few and all men. They lived mainly at Berez and now move between the village of Barovia and Vallaki.
   - He was at Berez nearly four centuries ago when a red lightning flash split the darkened sky; the next day Strahd came and the mists closed in. Only the Vistani can leave.
   - He travels with [Luvash](luvash.md).
-  - **He wears Petrina's amber shard on a bracelet on his left arm.** It was inert for years; three or four days ago it began sending him dreams of her, telling him there is a way to find her and to "search for my reflection in Vallaki." That is why he is in Vallaki. In contact with him, Gaille's [Void Child](khirad.md) became briefly tangible.
+  - **He wears Patrina's amber shard on a bracelet on his left arm.** It was inert for years; three or four days ago it began sending him dreams of her, telling him there is a way to find her and to "search for my reflection in Vallaki." That is why he is in Vallaki. In contact with him, Gaille's [Void Child](void-child.md) became briefly tangible.
+  - **GM-only (GM-confirmed 2026-12-11):** [Khirad](khirad.md), the Star of Secrets, is in that shard.
+  - **\[IDEA — NONCANONICAL\]** (Chris, 2026-12-11): his account to Gaille is incomplete. **Kasimir is still the one who sold Patrina out**, as in the published module. What he told Gaille is his version.
   - Gaille reminds him of the swamp folk of old, who treasured memories. He offered to share his notes, and the two spent the night in trance over his books.
 
   
@@ -57,6 +59,7 @@ nav_order: 20
 
 **Mentioned in:**
 
+- [Session 0.5d - Pursuit of Knowledge](../sessions/s00-5d.md)
 - [Session 9 - Campfire Confessions & the Woodcutter's Bride](../sessions/s09.md)
 - [Session 10 - Pies, a Stolen Diary & the Vistani of Vallaki](../sessions/s10.md)
 - [Session 11 - The Full Moon, the Wormy Refugees & Through the Gate](../sessions/s11.md)
@@ -65,13 +68,14 @@ nav_order: 20
 - [Gaille](../pcs/gaille.md)
 - [Father Lucien Petrovich](father-lucien-petrovich.md)
 - [Ireena Kolyana](ireena-kolyana.md)
+- [Khirad, the Star of Secrets](khirad.md)
 - [Lady Fiona Watcher](lady-fiona-watcher.md)
 - [Luvash](luvash.md)
 - [Morgantha](morgantha.md)
-- [Petrina Velikanova](petrina-velikanova.md)
+- [Patrina Velikovna](patrina-velikovna.md)
 - [Rahadin](rahadin.md)
 - [Stella Watcher](stella-watcher.md)
-- [Void Child - Khirad, the Star of Secrets](khirad.md)
+- [Void Child](void-child.md)
 - [Key Items](../items.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [The Tome of Strahd questline](../lore/tome-of-strahd.md)

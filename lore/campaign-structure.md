@@ -31,7 +31,7 @@ The Fanes are treated as a **wish-granter or power source** that whoever holds t
 
 | **PC** | **Fane** | **Why it fits / how it shows** |
 | :-: | :-: | :-: |
-| [Gaille](../pcs/gaille.md) | Spring (past, memory, knowledge) | Her pursuit of knowledge and immortality. Her [Void Child](../npcs/khirad.md) becomes a shard of the Spring Fane trying to relearn itself (leaning; Winter is still possible — see its entry). |
+| [Gaille](../pcs/gaille.md) | Spring (past, memory, knowledge) | Her pursuit of knowledge and immortality. Her [Void Child](../npcs/void-child.md) is a fragment of the Spring Fane trying to relearn itself (GM-confirmed 2026-12-11). |
 | [Reyna](../pcs/reyna.md) | Summer (present; the wolf) | Warlike, acts in the moment. The druids and werewolves sense the Summer Fane's presence or aura around her; werewolves can smell her, and she smells like them. The werewolves are tied to the Summer Fane by their origin (see [Cosmology](cosmology.md)). Acknowledged as the weakest link. |
 | [Cassandra](../pcs/cassandra-priam.md) | Autumn (future) | Already tied to [Madam Eva](../npcs/madam-eva.md); she is offered the ability to become an avatar. |
 | [Lyasra](../pcs/lyasra.md) | Winter (death & rebirth) | The [Deva](../npcs/the-deva.md) at [St. Markovia](../npcs/saint-markovia.md)'s Abbey offers to make her, in effect, a vampire in service of its goal of defeating [Strahd](../npcs/strahd-von-zarovich.md) and freeing Barovia's people. |

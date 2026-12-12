@@ -15,7 +15,7 @@ nav_order: 4
 
   
 
-  - [Khirad](npcs/khirad.md)/Void Child's true identity — ~~Elder Evil~~ (rejected 2026-12-02) — Spring Fane shard (leaning) vs. corrupted Winter Fane remnant. Needs reconciling before [Gaille](pcs/gaille.md)'s arc advances further.
+  - ~~Khirad/Void Child's true identity — Elder Evil (rejected 2026-12-02) — Spring Fane shard (leaning) vs. corrupted Winter Fane remnant.~~ **RESOLVED 2026-12-11 (GM-confirmed):** the [Void Child](npcs/void-child.md) is a fragment of the Spring Fane. [Khirad](npcs/khirad.md) is a separate being, in [Kasimir](npcs/kasimir-velikov.md)'s shard.
   - The Amber Temple's exact relationship to the Spring Fane's imprisonment — literally named for [Baba Lysaga](npcs/baba-lysaga.md)'s act, or an older nexus she later exploited?
   - Winter Fane's animal symbol — still a placeholder/question mark. *(2026-09-15 ideation: her primordial beast is the Winter Worm — [The Primordial Beasts](archive/s10-prep.md#the-primordial-beasts). Not explicitly confirmed as her "animal symbol.")*
   - The Soul Trap discovery mechanism during the Silver Age — self-identified as chronologically inconsistent, left open.
@@ -49,7 +49,7 @@ nav_order: 4
   - Whether [Esmeralda](npcs/esmeralda-davenir.md) appears in-session, and how/when.
   - [Gertruda](npcs/gertruda-stiegler.md)'s independent motivation is confirmed in direction but not yet scripted as scenes/letters.
   - How [Ireena](npcs/ireena-kolyana.md)/Tatiana's convergence-point role will surface to the players — needs seeding, not exposition.
-  - Which NPC branch ([Casimir](npcs/kasimir-velikov.md)/[Petrina](npcs/petrina-velikanova.md) vs. [Lady Watcher](npcs/lady-fiona-watcher.md)/[Stella](npcs/stella-watcher.md) vs. [Victor](npcs/victor-volokovich.md)) actually leads the party to the [Tome of Strahd](lore/tome-of-strahd.md) — deliberately left redundant/branching.
+  - Which NPC branch ([Casimir](npcs/kasimir-velikov.md)/[Patrina](npcs/patrina-velikovna.md) vs. [Lady Watcher](npcs/lady-fiona-watcher.md)/[Stella](npcs/stella-watcher.md) vs. [Victor](npcs/victor-volokovich.md)) actually leads the party to the [Tome of Strahd](lore/tome-of-strahd.md) — deliberately left redundant/branching.
   - The Volokoviches' redeeming trait/nuance — still being worked out. *(2026-09-15: goals articulated — [Vallaki's Factions (current working model)](archive/s10-prep.md#vallakis-factions-current-working-model) — but a redeeming trait still isn't named.)*
   - ~~No quest hook yet points toward the Abbey of [Saint Markovia](npcs/saint-markovia.md) — a gap.~~ **Addressed 2026-12-02 (ideation):** [Lyasra](pcs/lyasra.md)'s quest and [Theren](pcs/theren.md)'s search both lead there, since [the Deva](npcs/the-deva.md) wears [Reysatra](npcs/reysatra.md)'s body.
   - ~~[Isaac](npcs/izek-strazani.md) "Izek" Strazani as Ireena's brother~~ — **RESOLVED 2026-09-24: canon.** Still open: how the two were separated (ideation only), and when and how the relationship is revealed.
@@ -60,7 +60,7 @@ nav_order: 4
   - **(Added 2026-10-14)** Arabelle's clairvoyance: a Vistani gift (shared with [Madam Eva](npcs/madam-eva.md)?), and did it pull her to the den or did she follow a vision? Could it reach the party (a dream, [Cassandra](pcs/cassandra-priam.md)'s cards) as a way to find her?
   - **(Added 2026-10-14)** Why does Henrik host the spawn (threatened, paid, protecting someone)? Who do they answer to — [Anastrasya](npcs/strahds-brides.md#anastrasya-karelova)? *(2026-11-17 ideation: the vampire there is [Escher](npcs/escher.md), executing Anastrasya's plan.)* What clues lead the party to the shop, and what would make the spawn notice Arabelle (her scent, growing hunger, the bones arriving)?
   - ~~**(Added 2026-09-24)** The Vistani camp near Vallaki — encounter still unplanned.~~ **Played in Session 10.**
-  - ~~**(Added Session 10)** Why did Gaille's amber react to Kasimir? What does he want to discuss privately?~~ **Answered in [Session 11.5b](sessions/s11-5b.md):** the private talk was about the Amber Temple, and Kasimir wears an amber shard of his own ([Kasimir's Amber Bracelet](items.md#kasimirs-amber-bracelet)), the likeliest cause of the reaction.
+  - ~~**(Added Session 10)** Why did [Gaille](pcs/gaille.md)'s amber react to Kasimir? What does he want to discuss privately?~~ **Answered in [Session 11.5b](sessions/s11-5b.md):** the private talk was about the Amber Temple, and Kasimir wears an amber shard of his own ([Kasimir's Amber Bracelet](items.md#kasimirs-amber-bracelet)), the likeliest cause of the reaction.
   - ~~**(Added Session 10)** Who took [Theren](pcs/theren.md)'s gold?~~ **Resolved (GM-confirmed):** the rest of the party, while he was with Eliza. Theren still doesn't know.
   - **(Added Session 10)** How does [Reyna](pcs/reyna.md) know [Ludmilla](npcs/strahds-brides.md#ludmilla-vilisevic) survived? Log the source if there is one.
   - ~~**(Added Session 10)** Where did Eliza go?~~ **Resolved (GM-confirmed):** to Castle Ravenloft; she is Strahd's spy. The party doesn't know.
@@ -68,7 +68,7 @@ nav_order: 4
   - ~~**(Added 2026-09-16)** Does "Ludmilla Vilisevic" relate to the [Session 9](sessions/s09.md) "[Woodcutter's Bride](npcs/woodcutters-bride.md)"?~~ — **RESOLVED 2026-09-24 (canonical): they are the same character**, and she survived via an emergency portal ([Strahd's Brides](npcs/strahds-brides.md#ludmilla-vilisevic)). Also resolved: "Violetta" = Volenta Popofsky.
   - **(Added Session 9)** ~~Who was the noble vampire, and was her unusual death meaningful?~~ **RESOLVED 2026-09-24 (canonical):** Ludmilla, who escaped by emergency portal rather than dying. **Still open:** what exactly she was building (2026-09-19 proposal: supply lines to the castle for the Roc and to the upstream poison works — [Strahd's Machination: Poisoning the Winter Worm](archive/s10-prep.md#strahds-machination-poisoning-the-winter-worm)).
   - **(Added 2026-09-24)** Ludmilla's aftermath: how badly was she hurt, does she know who the party are, has she told Strahd, and does losing her undead workforce set back the poisoning schedule in [Strahd's Machination: Poisoning the Winter Worm](archive/s10-prep.md#strahds-machination-poisoning-the-winter-worm)? Does she want revenge?
-  - **(Added Session 9)** Is the Tarokka "lost soul"/ghost-card ally Petrina Velikanova (as previously assumed) or, per the party's own theory, Strahd's slain brother? Unconfirmed either way.
+  - **(Added Session 9)** Is the Tarokka "lost soul"/ghost-card ally Patrina Velikovna (as previously assumed) or, per the party's own theory, Strahd's slain brother? Unconfirmed either way.
 
   
 
@@ -99,13 +99,13 @@ nav_order: 4
 
 **From [Session 11.5b](sessions/s11-5b.md) (added 2026-12-12):**
 
-  - What or who is Petrina's "reflection in Vallaki," and why did the Void Child sing the same words?
+  - What or who is Patrina's "reflection in Vallaki," and why did the Void Child sing the same words?
   - What woke Kasimir's shard three or four days before the talk? (Meeting Gaille in [Session 10](sessions/s10.md) is the obvious candidate; timing unconfirmed.)
-  - Is the dream-Petrina stored in the shard, reaching through it, or something wearing her memory? How does that square with her being a banshee in the Castle Ravenloft catacombs?
-  - Is "Xanther" Exethanter? He was "a friend of Strahd."
-  - Is Kasimir's account of Petrina's death (taken by Rahadin on Strahd's orders) the whole truth?
-  - Does the web-and-pond vision confirm the Void Child as the Spring Fane's shard? Are all the shards linked?
-  - Khirad was named in play as a separate Amber Temple being and, per Gaille's source, an Elder Evil. Is the Void Child still "Khirad," or are they two beings?
+  - Is the dream-Patrina stored in the shard, reaching through it, or something wearing her memory? How does that square with her being a banshee in the Castle Ravenloft catacombs?
+  - ~~Is "Xanther" Exethanter?~~ **Yes (GM-confirmed 2026-12-11).**
+  - Is Kasimir's account of Patrina's death (taken by Rahadin on Strahd's orders) the whole truth? *\[IDEA — NONCANONICAL\] (Chris, 2026-12-11): no; Kasimir is still the one who sold Patrina out.* When, and how, does the party learn that?
+  - ~~Does the web-and-pond vision confirm the Void Child as the Spring Fane's shard?~~ **Yes (GM-confirmed 2026-12-11).** Still open: are all the shards linked?
+  - ~~Is the Void Child still "Khirad," or are they two beings?~~ **Two beings (GM-confirmed 2026-12-11):** Khirad is in Kasimir's shard. New question: are Kasimir's dreams of Patrina hers, Khirad's, or both?
 
 **From the Fanes/PCs/Strahd ideation recap (added 2026-12-02):**
 

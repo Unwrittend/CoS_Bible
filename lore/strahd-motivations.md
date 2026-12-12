@@ -36,7 +36,7 @@ Cross-cutting: exerting dominance/superiority (revenge + claiming Ireena); enter
 
 ## The three-way power struggle: Dark Powers vs. Strahd vs. the Fanes
 
-  - **Dark Powers** → tied to the Amber Temple and [Void Child](../npcs/khirad.md).
+  - **Dark Powers** → tied to the Amber Temple and [Void Child](../npcs/void-child.md).
   - **[Strahd](../npcs/strahd-von-zarovich.md)** → led by Strahd, with [Rahadin](../npcs/rahadin.md) as his primary agent.
   - **The Fanes** → led by [Madam Eva](../npcs/madam-eva.md), with the [Martikov](../npcs/the-martikov-family.md) family tied to this faction (exact role unspecified).
   - **Explicitly excluded** from this faction map: player characters, including [Cassandra](../pcs/cassandra-priam.md) — this is a map of the world's own power players, not party affiliations.

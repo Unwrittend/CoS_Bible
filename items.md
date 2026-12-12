@@ -25,9 +25,9 @@ A soul bottle that can carry [Reysatra](npcs/reysatra.md)'s soul out of Barovia.
 
   
 
-**REVISION (2026-12-02):** the Elder Evil identity in this entry (Khirad as Far Realm demigod) is **rejected (GM-confirmed)**. The shard is now a piece of a Fane, leaning Spring; see the [Void Child](npcs/khirad.md). The original text is kept below for history.
+**REVISION (2026-12-02):** the Elder Evil identity in this entry ([Khirad](npcs/khirad.md) as Far Realm demigod) is **rejected (GM-confirmed)**. **GM-confirmed 2026-12-11:** the shard holds the [Void Child](npcs/void-child.md), a fragment of the Spring Fane. Khirad is a separate being, and it is in [Kasimir's Amber Bracelet](#kasimirs-amber-bracelet). The original text is kept below for history.
 
-A fragment of a larger amber framework — once part of the prison architecture of the Amber Temple. Amber is a magical insulator, resistant to all forms of energy, which means the entity sealed within leaks through only very slowly. That entity is [Khirad](npcs/khirad.md), the Star of Secrets: an Elder Evil, a Far Realm demigod, naturally curious, and deeply amused by the living. The shard has already begun its work on [Gaille](pcs/gaille.md) — the vestige's influence grows in stages, each acceptance of its gifts pulling her closer to transformation and toward the Amber Temple, where Khirad's full power (and full corruption) awaits. The end state of total acceptance: a perpetual frozen smile, a voice reduced to a whisper, and advantage on Intelligence checks paid for in humanity.
+A fragment of a larger amber framework — once part of the prison architecture of the Amber Temple. Amber is a magical insulator, resistant to all forms of energy, which means the entity sealed within leaks through only very slowly. That entity is [Khirad](npcs/void-child.md), the Star of Secrets: an Elder Evil, a Far Realm demigod, naturally curious, and deeply amused by the living. The shard has already begun its work on [Gaille](pcs/gaille.md) — the vestige's influence grows in stages, each acceptance of its gifts pulling her closer to transformation and toward the Amber Temple, where Khirad's full power (and full corruption) awaits. The end state of total acceptance: a perpetual frozen smile, a voice reduced to a whisper, and advantage on Intelligence checks paid for in humanity.
 
   
 
@@ -41,7 +41,7 @@ Khirad manifests itself as 'Void Child' to Gaille. Void child can only speak in 
 
 **[Session 11.5b](sessions/s11-5b.md) (canonical):** [Kasimir](npcs/kasimir-velikov.md) calls the shards the Amber Temple's "books," and wears one himself ([Kasimir's Amber Bracelet](#kasimirs-amber-bracelet)). Gaille's Arcana check: the amber gives off abjuration magic and is a strong magical insulator, so with advanced enough magic it could hold memories, emotions or fragments of a person. The Void Child answered her musing with a vision of a pond, a woman in a spider web at its centre and people baptized in the web, then pointed at the shard; Gaille took it to mean the shards are linked like a web.
 
-**\[IDEA — NONCANONICAL\] See the REVISION note under Void Child's [NPC entry](npcs/khirad.md) — Khirad/Void Child's identity: Elder Evil rejected 2026-12-02; Spring Fane shard (leaning) vs. Winter Fane remnant is unresolved.**
+**Resolved 2026-12-11 (GM-confirmed):** the Void Child is a fragment of the Spring Fane, not Khirad. See the [Void Child](npcs/void-child.md) and [Khirad](npcs/khirad.md).
 
 ### Cassandra – Dark One's Tarokka Deck
 
@@ -127,7 +127,9 @@ A bracelet of wolf fangs — thematically bound to [Jacob](pcs/jacob.md)'s lycan
 
 ### Kasimir's Amber Bracelet
 
-**Canonical ([Session 11.5b](sessions/s11-5b.md)).** An amber shard on a bracelet that [Kasimir](npcs/kasimir-velikov.md) wears on his left arm. It was his sister [Petrina](npcs/petrina-velikanova.md)'s, and he kept it after [Strahd](npcs/strahd-von-zarovich.md) took her. For years it seemed to be only a keepsake. About three or four days before Session 11.5b it began sending him dreams of Petrina, who tells him there is a way to find her and to "search for my reflection in Vallaki." The [Void Child](npcs/khirad.md) stares at it, and when [Gaille](pcs/gaille.md) holds Kasimir's hand she can feel the Void Child, which she normally can't touch. Kasimir calls the shards the Amber Temple's "books." Likely why Gaille's amber flickered yellow at his touch in [Session 10](sessions/s10.md).
+**Canonical ([Session 11.5b](sessions/s11-5b.md)).** An amber shard on a bracelet that [Kasimir](npcs/kasimir-velikov.md) wears on his left arm. It was his sister [Patrina](npcs/patrina-velikovna.md)'s, and he kept it after [Strahd](npcs/strahd-von-zarovich.md) took her. For years it seemed to be only a keepsake. About three or four days before Session 11.5b it began sending him dreams of Patrina, who tells him there is a way to find her and to "search for my reflection in Vallaki." The [Void Child](npcs/void-child.md) stares at it, and when [Gaille](pcs/gaille.md) holds Kasimir's hand she can feel the Void Child, which she normally can't touch. Kasimir calls the shards the Amber Temple's "books." Likely why Gaille's amber flickered yellow at his touch in [Session 10](sessions/s10.md).
+
+**GM-only (GM-confirmed 2026-12-11):** **[Khirad](npcs/khirad.md), the Star of Secrets, is in this shard.** The party doesn't know.
 
 ### Belinda
 
@@ -135,7 +137,7 @@ A bracelet of wolf fangs — thematically bound to [Jacob](pcs/jacob.md)'s lycan
 
 Doll that houses the soul of [Mad Mary](npcs/mad-mary.md)'s miscarried first daughter. Desires a host to become alive. Loves her sister, [Gertruda](npcs/gertruda-stiegler.md) and always wants to keep her little sister safe. Has a empathic connection to those that touch it.
 
-**[Session 11](sessions/s11.md) (canonical):** carried by [Gaille](pcs/gaille.md). When she drew it out inside Vallaki to comfort the child [Gen](npcs/gen.md), she felt a longing, as if they were **in the right place** — feelings neither hers nor the [Void Child](npcs/khirad.md)'s. She didn't hand it over.
+**[Session 11](sessions/s11.md) (canonical):** carried by [Gaille](pcs/gaille.md). When she drew it out inside Vallaki to comfort the child [Gen](npcs/gen.md), she felt a longing, as if they were **in the right place** — feelings neither hers nor the [Void Child](npcs/void-child.md)'s. She didn't hand it over.
 
 **GM-confirmed canon (2026-10-21):** Belinda's "right place" refers to her sister [Gertruda](npcs/gertruda-stiegler.md), who is with [Von Richten](npcs/von-richten.md). The two are in hiding as a carnival troupe. The party doesn't know this yet.
 
@@ -176,7 +178,7 @@ Doll that houses the soul of [Mad Mary](npcs/mad-mary.md)'s miscarried first dau
 - [Strahd von Zarovich](npcs/strahd-von-zarovich.md)
 - [Strahd's Brides](npcs/strahds-brides.md)
 - [The Deva of St. Markovia's Abbey](npcs/the-deva.md)
-- [Void Child - Khirad, the Star of Secrets](npcs/khirad.md)
+- [Void Child](npcs/void-child.md)
 - [Von Richten](npcs/von-richten.md)
 - [Campaign structure: the three stories](lore/campaign-structure.md)
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](lore/cosmology.md)

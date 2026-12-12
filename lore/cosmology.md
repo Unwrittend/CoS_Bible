@@ -19,10 +19,10 @@ The Fanes are nature goddesses, each tied to a season, a time-domain (past/prese
 |  |  |  |  |  |  |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | **Fane** | **Season** | **Time domain** | **Worshippers** | **Animal** | **Status** |
-| **Spring** | Spring | Past | Swamp folk | Spider | Captured in amber by [Baba Lysaga](../npcs/baba-lysaga.md); a shard of her may be the [Void Child](../npcs/khirad.md) (2026-12-02, leaning) |
+| **Spring** | Spring | Past | Swamp folk | Spider | Captured in amber by [Baba Lysaga](../npcs/baba-lysaga.md); a fragment of her is the [Void Child](../npcs/void-child.md) (GM-confirmed 2026-12-11) |
 | **Summer** | Summer | Present | Forest folk | Wolf | Killed by [Strahd](../npcs/strahd-von-zarovich.md); becomes the Gulthias Tree |
 | **Autumn** | Autumn | Future | Mountain folk | Raven | Survives as **[Madam Eva](../npcs/madam-eva.md)** |
-| **Winter** | Winter | Death & rebirth | None (unworshipped) | Unassigned/TBD | Corrupted; joined the Dark Powers/Mother Night; became the mists — **once tentatively identified as [Void Child](../npcs/khirad.md)/Khirad; 2026-12-02 ideation leans toward the Void Child being a Spring Fane shard instead (REVISION, see [Void Child's entry](../npcs/khirad.md))** |
+| **Winter** | Winter | Death & rebirth | None (unworshipped) | Unassigned/TBD | Corrupted; joined the Dark Powers/Mother Night; became the mists — **once tentatively identified as [Void Child](../npcs/void-child.md)/[Khirad](../npcs/khirad.md); 2026-12-02 ideation leaned toward the Void Child being a Spring Fane shard instead, and on 2026-12-11 the GM confirmed it (REVISION, see [Void Child's entry](../npcs/void-child.md)). Khirad is a separate being.** |
 
   
 
@@ -109,8 +109,8 @@ The Fanes are nature goddesses, each tied to a season, a time-domain (past/prese
 
   - **The mists (nearly four centuries ago):** Kasimir and other elves were at Berez when the sky darkened and lightning struck with a brilliant red flash. The next day [Strahd](../npcs/strahd-von-zarovich.md) appeared and the mists crept in. No one has left since, except the Vistani. Anyone who wanders into the mists is turned around and spat back out near where they started.
   - **The first peoples:** before the mists, the forest folk, the mountain folk and the swamp folk. The swamp folk treasured memories, which fits the Spring Fane's people in the table above.
-  - **The dusk elves:** few remain, and only the men. Kasimir says [Rahadin](../npcs/rahadin.md), on Strahd's orders, took [Petrina](../npcs/petrina-velikanova.md) "and all the rest."
-  - **The Amber Temple:** a library of lost knowledge in the mountains; Petrina found it in Mount Baratok with location spells. She studied under an archmagus she called "Xanther" (likely Exethanter), said to be a friend of Strahd. Other beings she named there: Zrin-Halu the Howling Storm, Tarakamedes the Grave Wyrm, Delban the Star of Cold Hate, and [Khirad](../npcs/khirad.md) the Star of Secrets. Kasimir calls the amber shards its "books." The Resin Shrine of [Session 0.5d](../sessions/s00-5d.md) is the Amber Temple (GM-confirmed 2026-12-11).
+  - **The dusk elves:** few remain, and only the men. Kasimir says [Rahadin](../npcs/rahadin.md), on Strahd's orders, took [Patrina](../npcs/patrina-velikovna.md) "and all the rest."
+  - **The Amber Temple:** a library of lost knowledge in the mountains; Patrina found it in Mount Baratok with location spells. She studied under the archmagus Exethanter (Kasimir said "Xanther"; GM-confirmed 2026-12-11), said to be a friend of Strahd. Other beings she named there: Zrin-Halu the Howling Storm, Tarakamedes the Grave Wyrm, Delban the Star of Cold Hate, and [Khirad](../npcs/void-child.md) the [Star of Secrets](../npcs/khirad.md). Kasimir calls the amber shards its "books." The Resin Shrine of [Session 0.5d](../sessions/s00-5d.md) is the Amber Temple (GM-confirmed 2026-12-11).
 
 ## Tatiana / Ireena reincarnation lineage
 
@@ -137,7 +137,7 @@ The Fanes are nature goddesses, each tied to a season, a time-domain (past/prese
 - [Strahd von Zarovich](../npcs/strahd-von-zarovich.md)
 - [Strahd's Brides](../npcs/strahds-brides.md)
 - [The Martikov Family](../npcs/the-martikov-family.md)
-- [Void Child - Khirad, the Star of Secrets](../npcs/khirad.md)
+- [Void Child](../npcs/void-child.md)
 - [Key Items](../items.md)
 - [Campaign structure: the three stories](campaign-structure.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)

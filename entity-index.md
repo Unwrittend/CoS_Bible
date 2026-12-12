@@ -47,8 +47,8 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Ireena Kolyana | Irena, Ireena, Irena Kolyana, Kolyan's daughter, Tatiana | [npcs/ireena-kolyana.md](npcs/ireena-kolyana.md) | mixed | 11.5 |
 | Ismark the Great | Ismark the Great | [npcs/ismark-the-great.md](npcs/ismark-the-great.md) | canon |  |
 | Isaac "Izek" Strazani | Isaac, Izek | [npcs/izek-strazani.md](npcs/izek-strazani.md) | mixed | 11 |
-| Kasimir Velikov | Kasimir, Casimir | [npcs/kasimir-velikov.md](npcs/kasimir-velikov.md) | canon | 11.5 |
-| Void Child - Khirad, the Star of Secrets | Void Child, Khirad, The Star of Secrets | [npcs/khirad.md](npcs/khirad.md) | mixed | 11.5 |
+| Kasimir Velikov | Kasimir, Casimir | [npcs/kasimir-velikov.md](npcs/kasimir-velikov.md) | mixed | 11.5 |
+| Khirad, the Star of Secrets | Khirad, The Star of Secrets | [npcs/khirad.md](npcs/khirad.md) | canon | 11.5 |
 | Lady Fiona Watcher | Fiona, Lady Watcher | [npcs/lady-fiona-watcher.md](npcs/lady-fiona-watcher.md) | mixed |  |
 | Lugdana | Lugdana | [npcs/lugdana.md](npcs/lugdana.md) | canon | 9 |
 | Luvash |  | [npcs/luvash.md](npcs/luvash.md) | canon | 11.5 |
@@ -58,7 +58,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Milivoj | Dobri, Dobrijov | [npcs/milivoj.md](npcs/milivoj.md) | mixed | 12 |
 | Morgantha |  | [npcs/morgantha.md](npcs/morgantha.md) | mixed | 12 |
 | Ninthalor |  | [npcs/ninthalor.md](npcs/ninthalor.md) | canon |  |
-| Petrina Velikanova |  | [npcs/petrina-velikanova.md](npcs/petrina-velikanova.md) | canon | 11.5 |
+| Patrina Velikovna | Patrina, Petrina Velikanova | [npcs/patrina-velikovna.md](npcs/patrina-velikovna.md) | mixed | 11.5 |
 | Rahadin |  | [npcs/rahadin.md](npcs/rahadin.md) | mixed | 11.5 |
 | Reysatra |  | [npcs/reysatra.md](npcs/reysatra.md) | mixed |  |
 | Saint Markovia |  | [npcs/saint-markovia.md](npcs/saint-markovia.md) | canon |  |
@@ -70,6 +70,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | The Martikov Family | Martikovs, Mordakov, Mardikov, Urwin, Danika | [npcs/the-martikov-family.md](npcs/the-martikov-family.md) | mixed |  |
 | Victor Volokovich | Victor, Victor Vallakovich | [npcs/victor-volokovich.md](npcs/victor-volokovich.md) | mixed |  |
 | Violet Larkwing |  | [npcs/violet-larkwing.md](npcs/violet-larkwing.md) | canon |  |
+| Void Child | Void Child | [npcs/void-child.md](npcs/void-child.md) | mixed | 11.5 |
 | Von Richten | Rudolph van Richten, Rictavio, Alenik, Alanik, Van Richten | [npcs/von-richten.md](npcs/von-richten.md) | mixed | 12 |
 | The Woodcutter's Bride (Ludmilla) | Ludmilla Vilisevic, The Woodcutter's Bride | [npcs/woodcutters-bride.md](npcs/woodcutters-bride.md) | mixed | 10 |
 | Yeska |  | [npcs/yeska.md](npcs/yeska.md) | canon | 12 |
@@ -108,7 +109,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Session 10 - Pies, a Stolen Diary & the Vistani of Vallaki |  | [sessions/s10.md](sessions/s10.md) | canon | 10 |
 | Session 11 - The Full Moon, the Wormy Refugees & Through the Gate |  | [sessions/s11.md](sessions/s11.md) | canon | 11 |
 | Session 11.5 - Welcome to Vallaki |  | [sessions/s11-5.md](sessions/s11-5.md) | canon | 11.5 |
-| Session 11.5b - Amber Books by Candlelight |  | [sessions/s11-5b.md](sessions/s11-5b.md) | canon | 11.5 |
+| Session 11.5b - Amber Books by Candlelight |  | [sessions/s11-5b.md](sessions/s11-5b.md) | mixed | 11.5 |
 | Session 12 - The Stolen Bones |  | [sessions/s12.md](sessions/s12.md) | canon | 12 |
 
 ## Lore
