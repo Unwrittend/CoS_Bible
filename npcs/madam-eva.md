@@ -58,6 +58,7 @@ nav_order: 10
 - [Session 3.5b - The Shadow Theatre](../sessions/s03-5b.md)
 - [Session 8 - Tser Falls Encampment](../sessions/s08.md)
 - [Session 10 - Pies, a Stolen Diary & the Vistani of Vallaki](../sessions/s10.md)
+- [Session 13 - The Cradle at the Coffin Maker's](../sessions/s13.md)
 - [Cassandra Priam](../pcs/cassandra-priam.md)
 - [Arabelle](arabelle.md)
 - [Argonvost](argonvost.md)

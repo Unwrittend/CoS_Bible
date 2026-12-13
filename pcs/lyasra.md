@@ -3,7 +3,7 @@ title: "Lyasra"
 name: "Lyasra"
 type: "pc"
 status: "mixed"
-last-session: 11.5
+last-session: 13
 parent: "Player Characters"
 nav_order: 1
 ---
@@ -66,6 +66,7 @@ Why say three words when one will do.
     2.  8.0 - Learned for sure that the angel was in Barovia
     3.  11.0 - Spotted the refugees' infestation (natural 20 Perception). Cast *purify food and drink* through her feather on one of [Morgantha](../npcs/morgantha.md)'s pies and felt something push back hard; left winded and drowsy, she resisted sleep on a natural 20. Refused [Cassandra](cassandra-priam.md)'s wine.
     4.  11.5 - Noticed the gate guard writing on a scroll. Clashed with [Reyna](reyna.md) over money and being called "cleric." Carried [Gen](../npcs/gen.md) as her "buddy" and tracked the Blue Water Inn by smell (garlic everywhere). Talked a guard round by claiming they were from Krezk, then watched Reyna knock him out and get shot at the inn. Complimented the clown, healed Reyna, and led the way to St. Andral's Church. Froze on seeing [Father Lucien](../npcs/father-lucien-petrovich.md)'s vestments and stayed on guard; asked [Yeska](../npcs/yeska.md) for sanctuary.
+    5.  13.0 - Hacked the brambles back so [Theren](theren.md) could reach [Arabelle](../npcs/arabelle.md); burned a vampire spawn to a crisp with sacred flame; chased the beast that took Cassandra, slowed it with a ray of frost and hit it with a guiding bolt. Carried the femur wrapped in a blanket before Reyna took it ([Session 13](../sessions/s13.md)).
 
 **Fane tie \[IDEA — NONCANONICAL\] (*Ideation recap: Fanes, PCs & [Strahd](../npcs/strahd-von-zarovich.md)*, 2026-12-02):** tied to the **Winter Fane** (death & rebirth). The angel she seeks is [the Deva](../npcs/the-deva.md), which wears [Reysatra](../npcs/reysatra.md)'s body and offers to make her, in effect, a vampire in its service toward defeating Strahd and freeing Barovia. Endgame: she may be offered the chance to become the Winter Fane's vessel. See [Campaign structure](../lore/campaign-structure.md).
 
@@ -85,8 +86,10 @@ Why say three words when one will do.
 - [Session 11 - The Full Moon, the Wormy Refugees & Through the Gate](../sessions/s11.md)
 - [Session 11.5 - Welcome to Vallaki](../sessions/s11-5.md)
 - [Session 12 - The Stolen Bones](../sessions/s12.md)
+- [Session 13 - The Cradle at the Coffin Maker's](../sessions/s13.md)
 - [Reyna](reyna.md)
 - [Theren](theren.md)
+- [Escher Targolovich](../npcs/escher.md)
 - [Gen](../npcs/gen.md)
 - [Morgantha](../npcs/morgantha.md)
 - [The Deva of St. Markovia's Abbey](../npcs/the-deva.md)

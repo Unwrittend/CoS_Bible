@@ -35,6 +35,7 @@ nav_order: 35
 - [Session 10 - Pies, a Stolen Diary & the Vistani of Vallaki](../sessions/s10.md)
 - [Session 11 - The Full Moon, the Wormy Refugees & Through the Gate](../sessions/s11.md)
 - [Session 11.5b - Amber Books by Candlelight](../sessions/s11-5b.md)
+- [Session 13 - The Cradle at the Coffin Maker's](../sessions/s13.md)
 - [Theren](../pcs/theren.md)
 - [Alexei](alexei.md)
 - [Arabelle](arabelle.md)
@@ -42,5 +43,6 @@ nav_order: 35
 - [Kasimir Velikov](kasimir-velikov.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
+- [Current state](../current-state.md)
 
 <!-- backlinks:end -->

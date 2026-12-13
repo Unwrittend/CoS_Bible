@@ -53,6 +53,5 @@ nav_order: 32
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
 - [Changelog](../changelog.md)
-- [Current state](../current-state.md)
 
 <!-- backlinks:end -->

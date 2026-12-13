@@ -3,7 +3,7 @@ title: "Reyna"
 name: "Reyna"
 type: "pc"
 status: "mixed"
-last-session: 11.5
+last-session: 13
 parent: "Player Characters"
 nav_order: 6
 ---
@@ -27,6 +27,7 @@ nav_order: 6
 4.  10.0 - Bought out [Morgantha](../npcs/morgantha.md)'s last seven pies for 7 gp (she declined to eat one), traded candy to [Elaine](../npcs/elaine-groze.md) for [Stella Watcher](../npcs/stella-watcher.md)'s diary, and read it. Her background feature (commoners who look into her eyes fear her) frightened Elaine. Split off to the Barovian refugee camp and gathered rumors while the others were at the Vistani camp.
 5.  11.0 - Touched an infected refugee (she is immune to disease); Divine Sense found no undead. Cured [Emeric](../npcs/emeric.md) and [Magda](../npcs/magda.md)'s worms with Lay on Hands. Adopted the refugee child [Gen](../npcs/gen.md) into a baby-carrier sling with candy. Got the party through Vallaki's gate at night: her background feature and Persuasion failed, then Intimidation plus a 10 gp bribe worked. Plans to gather information overnight in commoner clothes.
 6.  11.5 - In Vallaki, sent [Ireena](../npcs/ireena-kolyana.md) to distract the guards and went with [Lyasra](lyasra.md) and Gen to the Blue Water Inn. Knocked out a guard of the watch who wanted to take them in for bribery and breaking in, took a silver longknife off him, and broke down the inn's door. **Lost an eye** to a crossbow-wielding clown inside and went down; Lyasra healed her. Her Divine Sense found St. Andral's Church hallowed (a warmth she'd not felt in Barovia) but felt it flicker out for a moment. Tried to handcuff "Ireena" (really [Cassandra](cassandra-priam.md)) to a pew, which Cassandra refused, and slept on a front pew waiting to speak with [Father Lucien](../npcs/father-lucien-petrovich.md).
+7.  13.0 - At [Henrik](../npcs/henrik-van-der-voort.md)'s, cuffed the sobbing coffin maker. The bramble creature recoiled from her and never attacked her. Crit the blond vampire with smites, then broke his jaw, triggering his transformation; tried to choke him loose from Cassandra with her silver holy symbol. Commandeered a horse at the stockyard ("Guards! He stole the Baron's treasure!"); a spawn killed it, so she took another. Confirmed the recovered femur is hallowed and keeps it in her reliquary. Rode off alone to hunt the two fleeing spawn (to be resolved offline) ([Session 13](../sessions/s13.md)).
 
   
 
@@ -44,6 +45,7 @@ nav_order: 6
 - [Session 11.5 - Welcome to Vallaki](../sessions/s11-5.md)
 - [Session 11.5b - Amber Books by Candlelight](../sessions/s11-5b.md)
 - [Session 12 - The Stolen Bones](../sessions/s12.md)
+- [Session 13 - The Cradle at the Coffin Maker's](../sessions/s13.md)
 - [Cassandra Priam](cassandra-priam.md)
 - [Lyasra](lyasra.md)
 - [Theren](theren.md)
@@ -54,6 +56,7 @@ nav_order: 6
 - [Escher Targolovich](../npcs/escher.md)
 - [Father Lucien Petrovich](../npcs/father-lucien-petrovich.md)
 - [Gen](../npcs/gen.md)
+- [Henrik van der Voort](../npcs/henrik-van-der-voort.md)
 - [Ireena Kolyana](../npcs/ireena-kolyana.md)
 - [Isaac "Izek" Strazani](../npcs/izek-strazani.md)
 - [Kasimir Velikov](../npcs/kasimir-velikov.md)
@@ -71,6 +74,7 @@ nav_order: 6
 - [Cosmology: Fanes, Strahd's deaths & the Silver Dragon](../lore/cosmology.md)
 - [Session 11 prep — Vallaki](../prep/s11-vallaki.md)
 - [Session 12 prep — Vallaki, day one](../prep/s12-vallaki.md)
+- [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md)
 - [Changelog](../changelog.md)
 - [Current state](../current-state.md)
 - [Open questions](../open-questions.md)

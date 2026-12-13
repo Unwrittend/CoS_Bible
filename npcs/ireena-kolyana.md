@@ -4,7 +4,7 @@ name: "Ireena Kolyana"
 aliases: ["Irena", "Ireena", "Irena Kolyana", "Kolyan's daughter", "Tatiana"]
 type: "npc"
 status: "mixed"
-last-session: 11.5
+last-session: 13
 parent: "NPCs"
 nav_order: 26.5
 ---
@@ -55,6 +55,7 @@ nav_order: 26.5
   - 9 - Judges the campfire stories; guides the party on the map and the Tarokka readings ([Argonvost](argonvost.md)'s Holt via the Luna River; the Holy Symbol at Luna Lake).
   - 10 - Explains the Durst mill bakery; identifies Stella Watcher as the diary's author; stays with Gaille through Kasimir's attention.
   - 11 - Insists on staying with her people at the refugee camp; recognized by Magda and Emeric; chooses the two of them for [Reyna](../pcs/reyna.md)'s healing; goes into Vallaki with the party.
+  - 13 - Went with the party to [Henrik](henrik-van-der-voort.md)'s shop (confirmed at the table) and waited hidden outside the door; chose to be "two of us" rather than invisible, so [Cassandra](../pcs/cassandra-priam.md) wore her old red-haired look. The vampire carrying off Cassandra ran past her without a second glance. [Theren](../pcs/theren.md) brought [Arabelle](arabelle.md) to her for safety ([Session 13](../sessions/s13.md)).
 
 **[IDEA — NONCANONICAL] 2026-10-27 ideation ([Session 12 prep](../prep/s12-vallaki.md)):** On day one she wants to see the refugee camp and wants an audience with [Vargas](baron-vargas-volokovich.md); she may simply march to his house. She would **try to wash the dye out of her hair** before confronting him, which brings [Izek](izek-strazani.md)'s red-hair fixation into play.
 
@@ -75,9 +76,11 @@ nav_order: 26.5
 - [Session 10 - Pies, a Stolen Diary & the Vistani of Vallaki](../sessions/s10.md)
 - [Session 11 - The Full Moon, the Wormy Refugees & Through the Gate](../sessions/s11.md)
 - [Session 11.5 - Welcome to Vallaki](../sessions/s11-5.md)
+- [Session 13 - The Cradle at the Coffin Maker's](../sessions/s13.md)
 - [Cassandra Priam](../pcs/cassandra-priam.md)
 - [Reyna](../pcs/reyna.md)
 - [Theren](../pcs/theren.md)
+- [Arabelle](arabelle.md)
 - [Argonvost](argonvost.md)
 - [Emeric](emeric.md)
 - [Escher Targolovich](escher.md)
