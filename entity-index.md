@@ -14,12 +14,12 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 
 | Name | Aliases | File | Status | Last session |
 | --- | --- | --- | --- | --- |
-| Cassandra Priam |  | [pcs/cassandra-priam.md](pcs/cassandra-priam.md) | mixed | 12 |
-| Gaille |  | [pcs/gaille.md](pcs/gaille.md) | mixed | 11.5 |
+| Cassandra Priam |  | [pcs/cassandra-priam.md](pcs/cassandra-priam.md) | mixed | 14 |
+| Gaille |  | [pcs/gaille.md](pcs/gaille.md) | mixed | 14 |
 | Jacob |  | [pcs/jacob.md](pcs/jacob.md) | canon |  |
-| Lyasra |  | [pcs/lyasra.md](pcs/lyasra.md) | mixed | 11.5 |
-| Reyna |  | [pcs/reyna.md](pcs/reyna.md) | mixed | 11.5 |
-| Theren |  | [pcs/theren.md](pcs/theren.md) | mixed | 11 |
+| Lyasra |  | [pcs/lyasra.md](pcs/lyasra.md) | mixed | 14 |
+| Reyna |  | [pcs/reyna.md](pcs/reyna.md) | mixed | 14 |
+| Theren |  | [pcs/theren.md](pcs/theren.md) | mixed | 14 |
 
 ## NPCs
 
@@ -27,7 +27,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | --- | --- | --- | --- | --- |
 | Alexei |  | [npcs/alexei.md](npcs/alexei.md) | canon | 10 |
 | Amogano |  | [npcs/amogano.md](npcs/amogano.md) | canon |  |
-| Arabelle |  | [npcs/arabelle.md](npcs/arabelle.md) | mixed | 12 |
+| Arabelle |  | [npcs/arabelle.md](npcs/arabelle.md) | mixed | 14 |
 | Argonvost |  | [npcs/argonvost.md](npcs/argonvost.md) | mixed | 9 |
 | Arrigal |  | [npcs/arrigal.md](npcs/arrigal.md) | canon | 10 |
 | Arturi |  | [npcs/arturi.md](npcs/arturi.md) | canon | 9 |
@@ -38,17 +38,17 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Eliza |  | [npcs/eliza.md](npcs/eliza.md) | canon | 10 |
 | Emeric | Emmerich | [npcs/emeric.md](npcs/emeric.md) | canon | 11.5 |
 | Ernest Larnack | Ernst, Ernst Larnack | [npcs/ernest-larnack.md](npcs/ernest-larnack.md) | mixed |  |
-| Escher Targolovich | Escher | [npcs/escher.md](npcs/escher.md) | idea |  |
+| Escher Targolovich | Escher | [npcs/escher.md](npcs/escher.md) | mixed | 14 |
 | Esmeralda D'Avenir | Esmeralda | [npcs/esmeralda-davenir.md](npcs/esmeralda-davenir.md) | canon |  |
 | Father Lucien Petrovich | Lucien, Lucian | [npcs/father-lucien-petrovich.md](npcs/father-lucien-petrovich.md) | mixed | 12 |
 | Gen | Generator, Jen | [npcs/gen.md](npcs/gen.md) | canon | 11.5 |
 | Gertruda Stiegler |  | [npcs/gertruda-stiegler.md](npcs/gertruda-stiegler.md) | mixed | 2 |
-| Henrik van der Voort | Henrik, the coffin maker | [npcs/henrik-van-der-voort.md](npcs/henrik-van-der-voort.md) | mixed | 12 |
-| Ireena Kolyana | Irena, Ireena, Irena Kolyana, Kolyan's daughter, Tatiana | [npcs/ireena-kolyana.md](npcs/ireena-kolyana.md) | mixed | 11.5 |
+| Henrik van der Voort | Henrik, the coffin maker | [npcs/henrik-van-der-voort.md](npcs/henrik-van-der-voort.md) | mixed | 14 |
+| Ireena Kolyana | Irena, Ireena, Irena Kolyana, Kolyan's daughter, Tatiana | [npcs/ireena-kolyana.md](npcs/ireena-kolyana.md) | mixed | 14 |
 | Ismark the Great | Ismark the Great | [npcs/ismark-the-great.md](npcs/ismark-the-great.md) | canon |  |
 | Isaac "Izek" Strazani | Isaac, Izek | [npcs/izek-strazani.md](npcs/izek-strazani.md) | mixed | 11 |
 | Kasimir Velikov | Kasimir, Casimir | [npcs/kasimir-velikov.md](npcs/kasimir-velikov.md) | mixed | 11.5 |
-| Khirad, the Star of Secrets | Khirad, The Star of Secrets | [npcs/khirad.md](npcs/khirad.md) | canon | 11.5 |
+| Khirad, the Star of Secrets | Khirad, The Star of Secrets | [npcs/khirad.md](npcs/khirad.md) | canon | 14 |
 | Lady Fiona Watcher | Fiona, Lady Watcher | [npcs/lady-fiona-watcher.md](npcs/lady-fiona-watcher.md) | mixed |  |
 | Lugdana | Lugdana | [npcs/lugdana.md](npcs/lugdana.md) | canon | 9 |
 | Luvash |  | [npcs/luvash.md](npcs/luvash.md) | canon | 11.5 |
@@ -111,6 +111,8 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Session 11.5 - Welcome to Vallaki |  | [sessions/s11-5.md](sessions/s11-5.md) | canon | 11.5 |
 | Session 11.5b - Amber Books by Candlelight |  | [sessions/s11-5b.md](sessions/s11-5b.md) | mixed | 11.5 |
 | Session 12 - The Stolen Bones |  | [sessions/s12.md](sessions/s12.md) | canon | 12 |
+| Session 13 - The First Visit to the Coffin Maker's |  | [sessions/s13.md](sessions/s13.md) | canon | 13 |
+| Session 14 - The Cradle at the Coffin Maker's |  | [sessions/s14.md](sessions/s14.md) | canon | 14 |
 
 ## Lore
 
@@ -130,7 +132,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | Session 10 prep (partly played) |  | [archive/s10-prep.md](archive/s10-prep.md) | idea |  |
 | Session 11 prep — Vallaki |  | [prep/s11-vallaki.md](prep/s11-vallaki.md) | mixed |  |
 | Session 12 prep — Vallaki, day one |  | [prep/s12-vallaki.md](prep/s12-vallaki.md) | idea |  |
-| Session 13+ prep — Escher takes "Ireena\ |  | [prep/s13-escher-takes-ireena.md](prep/s13-escher-takes-ireena.md) | idea |  |
+| Session 13+ prep — Escher takes "Ireena\ |  | [prep/s13-escher-takes-ireena.md](prep/s13-escher-takes-ireena.md) | mixed |  |
 
 ## Reference
 
@@ -139,7 +141,7 @@ Status: **canon** = confirmed in play; **idea** = GM ideation, `[IDEA — NONCAN
 | About this bible |  | [about.md](about.md) |  |  |
 | Changelog |  | [changelog.md](changelog.md) |  |  |
 | Conventions & canonicity rules |  | [conventions.md](conventions.md) |  |  |
-| Current state |  | [current-state.md](current-state.md) | canon | 12 |
+| Current state |  | [current-state.md](current-state.md) | canon | 14 |
 | Open questions |  | [open-questions.md](open-questions.md) | idea |  |
 | Technical reference |  | [tech.md](tech.md) |  |  |
 | Prompt templates |  | [templates.md](templates.md) |  |  |

@@ -3,8 +3,8 @@ title: "Escher Targolovich"
 name: "Escher Targolovich"
 aliases: ["Escher"]
 type: "npc"
-status: "idea"
-last-session: ""
+status: "mixed"
+last-session: 14
 parent: "NPCs"
 nav_order: 47
 ---
@@ -27,7 +27,7 @@ nav_order: 47
 
 **\[IDEA — NONCANONICAL\] 2026-12-05 ideation (Chris and Pranav, developed with Claude):** in the fight at the coffin maker's house he tries to capture [Ireena](ireena-kolyana.md) to please [Strahd](strahd-von-zarovich.md), but grabs [Cassandra](../pcs/cassandra-priam.md) in her Ireena disguise and carries her off toward Strahd (suggested: in Strahd's black carriage, borrowed without leave). Strahd sees through it and humiliates him. See [Session 13+ prep — Escher takes "Ireena"](../prep/s13-escher-takes-ireena.md).
 
-**Current narrative status:** Not yet encountered in play; his name hasn't been spoken at the table.
+**Current narrative status:** **[Session 14](../sessions/s14.md) (canonical): encountered in play** as "the blond vampire" at [Henrik](henrik-van-der-voort.md)'s house; his name was not spoken in the fiction. With three vampire spawn he hid on the ceiling upstairs, then dropped onto [Cassandra](../pcs/cassandra-priam.md) in her Ireena disguise: **"Hello, Irena. It has been so long."** When [Reyna](../pcs/reyna.md) broke his jaw he took Form 2 (a hulking half-wolf, half-bat beast), seized Cassandra by the throat and fled across the rooftops toward the city gates, running straight past the real, black-haired [Ireena](ireena-kolyana.md). To Cassandra: **"Pest, as always, Irena. Making life difficult for everyone around you."** She broke free and [Lyasra](../pcs/lyasra.md) and Cassandra brought him down. His body deflated in a familiar reddish miasma; **one of St. Andral's femurs**, wrapped in runed linen, was in his clothes. **He is dead** (GM-confirmed, Chris 2026-12-12). This confirms the 12-05 capture idea and the 11-17 idea that he ran the bones plot from Henrik's house; the Strahd meeting did not happen.
 
 ---
 
@@ -141,8 +141,10 @@ Ability scores, saving throws, skills, resistances, senses and languages are the
 
 **Mentioned in:**
 
+- [Session 14 - The Cradle at the Coffin Maker's](../sessions/s14.md)
 - [Cassandra Priam](../pcs/cassandra-priam.md)
 - [Henrik van der Voort](henrik-van-der-voort.md)
+- [Khirad, the Star of Secrets](khirad.md)
 - [Strahd von Zarovich](strahd-von-zarovich.md)
 - [Strahd's Brides](strahds-brides.md)
 - [Session 10 prep (partly played)](../archive/s10-prep.md)

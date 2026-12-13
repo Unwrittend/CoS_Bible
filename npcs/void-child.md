@@ -61,6 +61,7 @@ nav_order: 9
 - [Session 0.5d - Pursuit of Knowledge](../sessions/s00-5d.md)
 - [Session 11 - The Full Moon, the Wormy Refugees & Through the Gate](../sessions/s11.md)
 - [Session 11.5b - Amber Books by Candlelight](../sessions/s11-5b.md)
+- [Session 14 - The Cradle at the Coffin Maker's](../sessions/s14.md)
 - [Gaille](../pcs/gaille.md)
 - [Kasimir Velikov](kasimir-velikov.md)
 - [Khirad, the Star of Secrets](khirad.md)

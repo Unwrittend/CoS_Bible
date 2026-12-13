@@ -39,6 +39,8 @@ nav_order: 45
 **Mentioned in:**
 
 - [Session 12 - The Stolen Bones](../sessions/s12.md)
+- [Session 14 - The Cradle at the Coffin Maker's](../sessions/s14.md)
+- [Cassandra Priam](../pcs/cassandra-priam.md)
 - [Escher Targolovich](escher.md)
 - [Father Lucien Petrovich](father-lucien-petrovich.md)
 - [Henrik van der Voort](henrik-van-der-voort.md)
