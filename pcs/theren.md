@@ -3,7 +3,7 @@ title: "Theren"
 name: "Theren"
 type: "pc"
 status: "mixed"
-last-session: 13
+last-session: 14
 parent: "Player Characters"
 nav_order: 4
 ---
@@ -31,7 +31,7 @@ nav_order: 4
 1.  Between Sessions 9 and 10 - Stormed off after being told his sister could be trapped forever and spent the night with [Eliza](../npcs/eliza.md). While he was gone, the rest of the party stole his gold (GM-confirmed; Theren doesn't know who did it and suspects [Reyna](reyna.md)).
 2.  10.0 - Discovered his coin purse was empty. Stopped [Luvash](../npcs/luvash.md) whipping [Alexei](../npcs/alexei.md) at the Vistani camp, earning inspiration for the roleplay.
 3.  11.0 - Insisted the party guard [Ireena](../npcs/ireena-kolyana.md) when she chose to stay with the refugees. Identified the Tser Falls sedative herb in [Morgantha](../npcs/morgantha.md)'s pie (Medicine). Cured the child [Gen](../npcs/gen.md) with *lesser restoration* and declared her his child. Autopsied two refugee corpses and found icy boils incubating gel-encased worm pupae (Nature, helped by [Lyasra](lyasra.md)).
-4.  13.0 - Opened the crying coffin at [Henrik](../npcs/henrik-van-der-voort.md)'s and found [Arabelle](../npcs/arabelle.md) in the brambles; healed her, pulled her out with Lyasra's help, and shielded her with his own body when the coffin became a bramble creature and dragged them both back in. Escaped and got her outside to [Ireena](../npcs/ireena-kolyana.md). Examined her: unnaturally healthy, bleeding only from the tear ducts. Stayed to guard them and let the bramble creature go ([Session 13](../sessions/s13.md)).
+4.  14.0 - Opened the crying coffin at [Henrik](../npcs/henrik-van-der-voort.md)'s and found [Arabelle](../npcs/arabelle.md) in the brambles; healed her, pulled her out with Lyasra's help, and shielded her with his own body when the coffin became a bramble creature and dragged them both back in. Escaped and got her outside to [Ireena](../npcs/ireena-kolyana.md). Examined her: unnaturally healthy, bleeding only from the tear ducts. Stayed to guard them and let the bramble creature go ([Session 14](../sessions/s14.md)).
 
 **No Fane (*Ideation recap: Fanes, PCs & [Strahd](../npcs/strahd-von-zarovich.md)*, 2026-12-02):** Theren is the only PC who entered the mists of his own volition (GM statement). **\[IDEA — NONCANONICAL\]** Because of that, he is not tied to a Fane. His thread runs through his sister: [Reysatra](../npcs/reysatra.md)'s body is worn by [the Deva](../npcs/the-deva.md) at [St. Markovia](../npcs/saint-markovia.md)'s Abbey (its eyes are not her green), her soul may be in the Amber Temple, and she once gave his family's emblem on an oak shield to the Volokoviches ([The Larkwing Shield](../items.md#the-larkwing-shield)). See [Campaign structure](../lore/campaign-structure.md).
 
@@ -52,7 +52,8 @@ nav_order: 4
 - [Session 11 - The Full Moon, the Wormy Refugees & Through the Gate](../sessions/s11.md)
 - [Session 11.5 - Welcome to Vallaki](../sessions/s11-5.md)
 - [Session 12 - The Stolen Bones](../sessions/s12.md)
-- [Session 13 - The Cradle at the Coffin Maker's](../sessions/s13.md)
+- [Session 13 - The First Visit to the Coffin Maker's](../sessions/s13.md)
+- [Session 14 - The Cradle at the Coffin Maker's](../sessions/s14.md)
 - [Lyasra](lyasra.md)
 - [Alexei](../npcs/alexei.md)
 - [Amogano](../npcs/amogano.md)

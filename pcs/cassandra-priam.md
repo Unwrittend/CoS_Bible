@@ -3,7 +3,7 @@ title: "Cassandra Priam"
 name: "Cassandra Priam"
 type: "pc"
 status: "mixed"
-last-session: 13
+last-session: 14
 parent: "Player Characters"
 nav_order: 2
 ---
@@ -83,7 +83,7 @@ Quirks:
 5.  11.0 - Lycius is still asleep from the pie, lying on her head. Offered a Tarokka reading on the sickness's cause (not drawn). Pressed [Emeric](../npcs/emeric.md) on whether the pies were what made the refugees sick.
 6.  11.5 - In the stockyard, with [Ireena](../npcs/ireena-kolyana.md)'s permission, used her Tarokka cards to disguise herself as Ireena (the Charlatan) and make the real Ireena invisible (a veiled woman). Followed to St. Andral's wearing Ireena's face and scolded [Reyna](reyna.md) for her "greenhorn behavior." Refused to let Reyna handcuff her (as "Ireena") to a pew; stays in the middle of the group instead.
 7.  12.0 - Cast a divination to find the taken refugee children: taking on an aspect of a raven, she saw them marching towards a den overlooking a mountain lake. Her familiar Lycius is now addicted to [Morgantha](../npcs/morgantha.md)'s dream pies.
-8.  13.0 - Had renewed her Ireena disguise after [Milivoj](../npcs/milivoj.md)'s house (Ireena chose "two of us" this time). Lycius is awake again; she has banned him from pies. Watched the stairs; Lycius spotted the four vampires on the ceiling. The blond vampire greeted her as "Irena" and later carried her off by the throat across the rooftops; she broke free, finished him with a chromatic orb and found St. Andral's femur in runed linen on his body ([Session 13](../sessions/s13.md)).
+8.  14.0 - Had renewed her Ireena disguise after [Milivoj](../npcs/milivoj.md)'s house (Ireena chose "two of us" this time). Lycius is awake again; she has banned him from pies. Watched the stairs; Lycius spotted the four vampires on the ceiling. The blond vampire greeted her as "Irena" and later carried her off by the throat across the rooftops; she broke free, finished him with a chromatic orb and found St. Andral's femur in runed linen on his body ([Session 14](../sessions/s14.md)).
 
 **Fane tie \[IDEA — NONCANONICAL\] (*Ideation recap: Fanes, PCs & [Strahd](../npcs/strahd-von-zarovich.md)*, 2026-12-02):** tied to the **Autumn Fane** through [Madam Eva](../npcs/madam-eva.md). She is offered the ability to become an avatar. See [Campaign structure](../lore/campaign-structure.md).
 
@@ -106,7 +106,8 @@ Quirks:
 - [Session 11 - The Full Moon, the Wormy Refugees & Through the Gate](../sessions/s11.md)
 - [Session 11.5 - Welcome to Vallaki](../sessions/s11-5.md)
 - [Session 12 - The Stolen Bones](../sessions/s12.md)
-- [Session 13 - The Cradle at the Coffin Maker's](../sessions/s13.md)
+- [Session 13 - The First Visit to the Coffin Maker's](../sessions/s13.md)
+- [Session 14 - The Cradle at the Coffin Maker's](../sessions/s14.md)
 - [Lyasra](lyasra.md)
 - [Reyna](reyna.md)
 - [Escher Targolovich](../npcs/escher.md)

@@ -10,7 +10,7 @@ nav_order: 0
 
 **\[IDEA — NONCANONICAL\] Everything on this page is GM ideation, not actual play.** Sources: an idea Chris worked out with Pranav, then developed in an ideation conversation with Claude (2026-12-05). The core idea (first section) is Chris and Pranav's; the rest are Claude's suggestions that Chris asked to have noted as ideas, not decisions. **Extended by Chris's solo voice-memo ideation (2026-12-09)**: see [The rewind, Escher's play and Strahd's quest](#the-rewind-eschers-play-and-strahds-quest-2026-12-09) below; where it differs from the 12-05 suggestions, it is the newer GM thinking.
 
-## What happened in play ([Session 13](../sessions/s13.md), canonical)
+## What happened in play ([Session 14](../sessions/s14.md), canonical)
 
 Logged 2026-12-13. These parts of the ideation below **happened in play and are now canon**; everything else on this page is still \[IDEA — NONCANONICAL\].
 
@@ -18,7 +18,7 @@ Logged 2026-12-13. These parts of the ideation below **happened in play and are 
   - **The fight was at the coffin maker's house**, with [Escher](../npcs/escher.md) there running the bones plot. One femur was on him.
   - **Escher spoke to "[Ireena](../npcs/ireena-kolyana.md)" as if he knew her** ("Hello, Irena. It has been so long") and **grabbed [Cassandra](../pcs/cassandra-priam.md)** in her disguise, by the throat in Form 2, and ran; **the disguise held** (he ran past the real Ireena); **the fight became a chase.**
   - **Henrik is a coward** who hid [Arabelle](../npcs/arabelle.md) in a coffin.
-  - **Differs from the ideation:** the vampires hid on the ceiling rather than openly planning; the chase ran toward the city gates and **ended with Cassandra breaking free and Escher brought down**, so **[Strahd](../npcs/strahd-von-zarovich.md) never appeared**. Whether Escher is destroyed is unconfirmed. Chris told the table this was "half the encounter."
+  - **Differs from the ideation:** the vampires hid on the ceiling rather than openly planning; the chase ran toward the city gates and **ended with Cassandra breaking free and Escher brought down**, so **[Strahd](../npcs/strahd-von-zarovich.md) never appeared**. Escher is dead (GM-confirmed 2026-12-12). Chris told the table this was "half the encounter."
   - From the separate 2026-12-10 ideation (not on this page): Arabelle's coffin grew into the bramble creature ("the Cradle"), which ignored [Reyna](../pcs/reyna.md) and attacked the vampires, then took Henrik.
 
 ## Purpose
@@ -28,7 +28,7 @@ Speed up the timeline and make the party's choices simpler, so the players make 
 ## The core idea (Chris and Pranav)
 
   - In the fight, [Escher](../npcs/escher.md), who wants to please [Strahd](../npcs/strahd-von-zarovich.md), tries to capture [Ireena](../npcs/ireena-kolyana.md).
-  - [Cassandra](../pcs/cassandra-priam.md) currently looks like Ireena (her Tarokka disguise from [Session 11.5](../sessions/s11-5.md)), so **he captures Cassandra**. *(Happened in play, [Session 13](../sessions/s13.md).)*
+  - [Cassandra](../pcs/cassandra-priam.md) currently looks like Ireena (her Tarokka disguise from [Session 11.5](../sessions/s11-5.md)), so **he captures Cassandra**. *(Happened in play, [Session 14](../sessions/s14.md).)*
   - He takes her toward Castle Ravenloft and Strahd. Either Strahd meets them nearby, or Escher takes her to the Amber Temple.
   - Ideally the players encounter Strahd there. **Strahd is disappointed that the party snubbed his dinner invitation.** *(Canon basis: in [Session 7](../sessions/s07.md) the strix invited the party to Strahd's castle; they never went.)*
 
@@ -134,7 +134,7 @@ Speed up the timeline and make the party's choices simpler, so the players make 
   - Which Fane or Tarokka card frames the rewind vision, and whether it's one Fane or the four vestiges (2026-12-09).
   - What the fourth vestige is, and what MacGuffin represents each Fane's power in Strahd's quest (2026-12-09).
   - Why Strahd doesn't know where [Ireena](../npcs/ireena-kolyana.md) is (garbled in the 2026-12-09 memo).
-  - ~~How long the Tarokka disguise lasts, and whether it drops during the capture.~~ It held through the capture ([Session 13](../sessions/s13.md)); [Cassandra](../pcs/cassandra-priam.md) had renewed it after [Milivoj](../npcs/milivoj.md)'s house.
+  - ~~How long the Tarokka disguise lasts, and whether it drops during the capture.~~ It held through the capture ([Session 14](../sessions/s14.md)); [Cassandra](../pcs/cassandra-priam.md) had renewed it after [Milivoj](../npcs/milivoj.md)'s house.
   - What the court does to [Escher](../npcs/escher.md) afterwards, and whether he turns informant.
   - What happens to the bones, the Festival and the children while the party is away.
 
@@ -144,7 +144,7 @@ Speed up the timeline and make the party's choices simpler, so the players make 
 
 **Mentioned in:**
 
-- [Session 13 - The Cradle at the Coffin Maker's](../sessions/s13.md)
+- [Session 14 - The Cradle at the Coffin Maker's](../sessions/s14.md)
 - [Cassandra Priam](../pcs/cassandra-priam.md)
 - [Arabelle](../npcs/arabelle.md)
 - [Escher Targolovich](../npcs/escher.md)

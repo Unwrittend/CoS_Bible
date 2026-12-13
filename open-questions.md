@@ -123,11 +123,11 @@ nav_order: 4
   - What the court does to Escher afterwards; does he turn informant?
   - What happens in Vallaki (bones, Festival, children) while the party is away.
 
-**From [Session 13](sessions/s13.md) (added 2026-12-13):**
+**From [Session 14](sessions/s14.md) (added 2026-12-13):**
 
-  - Is [Escher](npcs/escher.md) destroyed? His body deflated in a familiar reddish miasma and stayed where it fell.
+  - ~~Is [Escher](npcs/escher.md) destroyed?~~ **RESOLVED 2026-12-12 (GM-confirmed):** yes, he is dead. Open: how [Strahd](npcs/strahd-von-zarovich.md) and the brides react.
   - What caused the time snap at Henrik's, and why does everyone remember the undone timeline?
-  - Where are the rest of St. Andral's bones? What is the runed linen wrapping (a divination god's script; the word "Kyria" is uncertain), and did it block Gaille's detection?
+  - Where are the rest of St. Andral's bones? What is the runed linen wrapping (a divination god's script naming [Khirad](npcs/khirad.md), GM-confirmed), and did it block Gaille's detection?
   - Why does [Arabelle](npcs/arabelle.md) cry blood, and why is she unnaturally healthy?
   - What becomes of the bramble creature (the Cradle) roaming Vallaki's walls, and of [Henrik](npcs/henrik-van-der-voort.md) inside it?
   - How does Reyna's offline hunt for the two fleeing spawn end?
